@@ -9,8 +9,8 @@ export class SearchUtils {
    * Exemplo: "João Música!" → "joao musica"
    */
   static normalizarTexto(texto: string): string {
-    return texto
-      ?.normalize('NFD')
+      return (texto || '')
+      .normalize('NFD')
       .replace(/[\u0300-\u036f]/g, '')
       .replace(/[^\w\s]/gi, '')
       .toLowerCase();

@@ -1,13 +1,11 @@
 <app-header></app-header>
 
 <div class="main-content">
-  <div class="search-container" style="margin-bottom: 20px;">
-    <input
-      type="text"
-      placeholder="Pesquise o nome da música..."
-      [(ngModel)]="searchTerm"
-      (input)="filtrarMusicas()"
-    />
+  <div class="search-container linha-busca" style="margin-bottom: 20px;">
+    <input type="text" placeholder="Pesquise o nome da música..." [(ngModel)]="searchTerm" (input)="filtrarMusicas()">
+    <a class="botao-lateral" routerLink="/crud" title="Editar">
+      <img src="assets/editar-musicas.png" alt="Editar">
+    </a>
   </div>
 
   <div *ngIf="musicasAgrupadasFiltradas">

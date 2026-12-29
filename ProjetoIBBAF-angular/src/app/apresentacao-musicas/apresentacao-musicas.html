@@ -21,7 +21,9 @@
     Celebrai com júbilo ao SENHOR, todas as terras.
   </h2>
 
-  <div class="busca-container">
+  <div class="busca-container linha-busca">
     <input type="text" [(ngModel)]="termoBusca" (ngModelChange)="filtrarMusicas()">
+    <a class="botao-lateral" routerLink="/visualizar" title="Ver todas">
+      <img src="assets/visualizar-musicas.svg" alt="Ver todas">
+    </a>
   </div>
-</div>

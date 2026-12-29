@@ -1,57 +1,97 @@
 [
   {
-    "nome": "Glorifica",
+    "id": "247",
+    "cifra": "D            G          D            G      A\nGlorifica, glorifica, Glorifica a Jesus, o Rei\nD           G         D            G    D\nMajestoso, Poderoso, Glorioso é o Vencedor\n A\nEle nos comprou e nos justificou\n         G         Em        A\nNos deu vida nova para O adorar\nF#m7              Bm\nE com seu sangue nos lavou\n F#m7                Bm\nCom seu amor nos conquistou\n        G         F#m         Em           A\nNos fez geração eleita Santos e herdeiros seus\n       G         F#m          Em           A\nNos fez povo adquirido Justos e filhos de Deus",
+    "atualizado": {
+      "_seconds": 1798352554,
+      "_nanoseconds": 885000000
+    },
     "letra": "Glorifica, glorifica\nGlorifica a Jesus, o Rei\nMajestoso, Poderoso\nGlorioso é o Vencedor\n\nEle nos comprou\nE nos justificou\nNos deu vida nova\nPara O adorar\nE com seu sangue\nNos lavou\nCom seu amor nos conquistou\nNos fez geração eleita\nSantos e herdeiros seus\nNos fez povo adquirido\nJustos e filhos de Deus",
-    "id": 247
+    "nome": "Glorifica"
   },
   {
     "nome": "Glória Pra Sempre",
+    "atualizado": {
+      "_seconds": 1798352555,
+      "_nanoseconds": 26000000
+    },
     "letra": "Glória pra sempre, ao Cordeiro de Deus\nA Jesus, o Senhor, ao Leão de Judá\nA raiz de Davi, que venceu e o livro abrirá\nO céu, a terra e o mar,\nE tudo o que neles há\nO adorarão, e confessarão:\nJesus Cristo é o Senhor!\n\nEle é O Senhor, Ele é O Senhor!\nRessurreto dentre os mortos, Ele é O Senhor\nTodo joelho se dobrará, toda língua confessará\nQue Jesus Cristo é O Senhor!",
-    "id": 248
+    "cifra": "E         C#m         F#m      B7\nGlória pra sempre ao Cordeiro de Deus\n     E      C#m      F#m     B7\nA Jesus o Senhor, ao Leão de Judá\n    E      C#m        F#m    B7        E   A   E\nÀ Raiz de Davi, que venceu e o livro abrirá\n   E    F#m       B7     E   A   E\nO Céu a Ter   -   ra e o Mar\n   E     C#m     F#m     B7\nE tudo o que neles há\n  E    E7   A      A#°\nO adorarão e confessarão\n  E       C#m    F#m       B7       E   A    E\nJesus     Cristo     é     o     Senhor\nE          F#m        B7         E\nEle é o Senhor,       Ele é o Senhor\n      E           C#m              F#m     B7\nRessurreto dentre os mortos Ele é o Senhor\n      E           E7\nTodo joelho se dobrará\n       A           A#°\nToda a língua confessará\n       E      C#m       F#m     B7       E   A    E\nQue Jesus     Cristo     é      o     Senhor",
+    "id": "248"
   },
   {
     "nome": "Glória, Glória nas Alturas",
     "letra": "Glória, glória nas alturas\nGlória ao Rei exaltado\nGlória ao Cordeiro de Deus\nGlória ao Verbo Vivo de Deus\nGlória a Jesus\n\nGlória, (Glória)\nGlória, (Glória)\nGlória a Jesus",
-    "id": 249
+    "cifra": "G       C\nGlória, glória nas alturas\n  G    C\nGlória ao Rei exaltado\n  Em       D           C    C  D\nGlória ao Cordeiro de Deus\n  Em       D             C\nGlória ao Verbo Vivo de Deus\nG   D  C  D  G\nGlória a Jesus\n  C\nGlória, (Glória)\n  G\nGlória, (Glória)\n  A         D         G   D  C  D  G\nGlória a Jesus (2ªvez Glória a Jesus)",
+    "id": "249",
+    "atualizado": {
+      "_seconds": 1798352555,
+      "_nanoseconds": 252000000
+    }
   },
   {
     "nome": "Grande Deus, Quem É Semelhante A Ti",
+    "id": "250",
+    "cifra": "A4  A A9 A             Bm    Bm7\nGrande Deus, quem é Semelhante a Ti?\n  A/C# D    A/C#    Bm7    Bm7/A           E/G#  E\nMesmo sendo Santo em glória vens estar conosco aqui\n      A4 A A9 A            Bm   Bm7\nTua presença é fonte de adoração\n  A/C#  D   A/C#  Bm7    Bm7/A    E/G# E\nTeu poder é derramado em nossos corações\n   F#m7         D        C#m      D\nE até sobre os servos e servas virá\nA    (19-110-19-210-39)\n(1ª vez) Seu Espírito\n            Bm         C#m\n(2ª vez) A promessa de Deus\n        D        E\nQue não pode falhar\n   A4  A  A9 A             Bm\nJamais se viu Deus tão Poderoso assim\n A/C#   D   A/C#    Bm7    Bm7/A       E/G#  E\nQue trabalha por aqueles que esperam o Seu agir\n   A4  A  A9 A            Bm\nJamais se viu Deus Maravilhoso assim\nBm  C#m  D D#°    A/E   F#m            Bm7  Bm7/A   (E4 E)\nQue me amasse na cruz             sofrendo até o fim\n   A4  A  A9 A              Bm\nJamais se viu Deus tão Glorioso assim\nD   C#m  D  A/C#     C#m  D  Bm  (E)\nQue derrame o próprio Espírito\nA    (19-110-19-210-39) 2x\nEm mim",
     "letra": "Grande Deus, quem é semelhante a Ti?\nMesmo sendo Santo em glória\nVens estar conosco aqui\nTua presença é fonte de adoração\nTeu poder é derramado em nossos corações\n\nE até sobre os servos e servas virá\nSeu Espírito\n\nGrande Deus, quem é semelhante a Ti?\nMesmo sendo Santo em glória\nVens estar conosco aqui\nTua presença é fonte de adoração\nTeu poder é derramado em nossos corações\n\nE até sobre os servos e servas virá\nA promessa de Deus\nQue não pode falhar\n\nJamais se viu Deus tão poderoso assim\nQue trabalha por aqueles que esperam o Seu agir\n\nJamais se viu Deus Maravilhoso assim\nQue me amasse na cruz sofrendo até o fim\n\nJamais se viu Deus tão glorioso assim\nQue derrame o próprio Espírito em mim",
-    "id": 250
+    "atualizado": {
+      "_seconds": 1798352555,
+      "_nanoseconds": 385000000
+    }
   },
   {
-    "nome": "Grande e Fiel (Toque de Poder)",
+    "id": "251",
     "letra": "Grande e Fiel\nÉ o Senhor, meu Deus\nGrande e Fiel\nÉ o Senhor, Criador\n\nTudo o que faz\nManifesta o Teu Poder (2X)\nTudo o que faz\nManifesta o Teu Poder e Glória\nA minha Vida\nManifesta o Teu Poder",
-    "id": 251
+    "nome": "Grande e Fiel (Toque de Poder)"
   },
   {
-    "nome": "Grande é O Senhor",
+    "cifra": "A7+          Bm\nGrande é O Senhor\n                   A7+\nE mui digno de louvor\n      Bm\nNa cidade do nosso Deus\n           F#m    E/G#\nSeu Santo Monte\nA                 Bm   C#m   D E\nA Alegria de toda terra\n A7+           Bm\nGrande é O Senhor\n                   A7+\nEm quem temos a vitória\n     Bm\nQue nos ajuda\n           F#m   E/G#\nContra o inimigo\n    A                        Bm  C#m   D E\nPor isso diante Dele nos prostramos\n   A                         C#m  (Bm Cm C#m)\nQueremos o Teu Nome engrandecer\nD           A/C#\nE agradecer-Te\n          Bm              E\nPor Tuas obras em nossas vidas\n    A                       C#m  (Bm  Cm C#m)\nConfiamos em Teu infinito amor\n      D                A/C#\nPois só Tu és o Deus Eterno\n Bm           E       A\nSobre toda a terra e céu",
     "letra": "Grande é O Senhor\nE mui digno de louvor\nNa cidade do nosso Deus\nSeu Santo Monte\nA Alegria de toda terra\n\nGrande é O Senhor\nEm quem temos a vitória\nQue nos ajuda\nContra o inimigo\nPor isso diante Dele nos prostramos\n\nQueremos o Teu Nome engrandecer\nE agradecer-Te\nPor Tua obra em nossas vidas\nConfiamos em Teu infinito amor\nPois só Tu és o Deus Eterno\nSobre toda a terra e céu",
-    "id": 252
+    "id": "252",
+    "nome": "Grande é O Senhor",
+    "atualizado": {
+      "_seconds": 1798352555,
+      "_nanoseconds": 517000000
+    }
   },
   {
+    "id": "253",
     "nome": "Grande, Forte e Poderoso (Lugares Celestiais)",
+    "cifra": "E       B/Eb        C#m7\nGrande, Forte e Poderoso\nA       F#m7      B4 B7\nÉ o Teu nome Senhor\nE      B/Eb         C#m7\nNão há outro como Jesus\nA               F#m7                  B4     (C#m7  B A – 2x)\nQue ao mundo tanto amou\nE        B/Eb        C#m7\nGrande, Forte e Poderoso\nA       F#m7      B4 B7\nÉ o Teu nome Senhor\nE      B/Eb         C#m7\nNão há outro como Jesus\nA       F#m7         B4 B7\nQue ao mundo tanto amou\nF#m7                  B7\nLevantarei as minhas mãos\nF#m7                     A                       B7 (2 comp) A/C# (2 comp) B/Eb (3 comp)\nDeclararei que só Tu és meu Rei\nB/Eb   E   B/Eb   C#m7\nSalva-dor, Reden-tor\n       A         F#m         B4\nCordeiro de Deus que na cruz morreu\n            E  B/Eb   C#m7\nE assim me fez vence-dor\n          A     F#m             B4\nFez-me assentar em lugares celestiais\nMODULAÇÃO:  C#m7  B  A / C#m7 A C D (Sobe tom para G)\nAm7                  D\nSeguro estou em Ti, Senhor\nAm7             C                   D  (2 comp)  Em (2 comp)  D/F# (3 comp)\nEm Teus braços de amor\nD/F#   G   D/F#   Em\nSalva-dor, Reden-tor\n       C         Am        D4/7\nCordeiro de Deus que na cruz morreu\n            G  D/F#   Em7\nE assim me fez vence-dor\n          C     Am             D4/7\nFez-me assentar em lugares celestiais\nOPCIONAL – Sobe tom para “A” e repete refão",
     "letra": "Grande, Forte e Poderoso\nÉ o Teu nome Senhor\nNão há outro como Jesus\nQue ao mundo tanto amou\n\nLevantarei as minhas mãos\nDeclararei que só Tu és meu Rei\n\nSalvador, Redentor\nCordeiro de Deus que na cruz morreu\nE assim me fez vencedor\nFez-me assentar em lugares celestiais\n\nSeguro estou em Ti, Senhor\nEm Teus braços de amor",
-    "id": 253
+    "atualizado": {
+      "_seconds": 1798352555,
+      "_nanoseconds": 652000000
+    }
   },
   {
     "nome": "Grandes São as Tuas Obras (Rei das Nações)",
     "letra": "Grandes são as Tuas obras\nSenhor Deus, Todo Poderoso\nJustos e verdadeiros são\nOs Teus caminhos\n\nOh Rei das nações\nQuem não temerá?\nQuem não glorificará Teu Nome?\nOh Rei das nações\nQuem não Te louvará?\nPois só Teu Nome é Santo\n\nTodas as nações virão\nE se prostrarão diante de Ti\nPois os Teus atos de justiça\nSe fizeram manifestos",
-    "id": 254
+    "cifra": "G\nGrandes são as Tuas obras\n                  E\nSenhor Deus, Todo Poderoso\nC        G/B         Am   Am/G      D/F#\nJustos e verdadeiros são os Teus caminhos\n    G\nOh Rei das Nações quem não temerá?\n                          E\nQuem não glorificará Teu Nome?\n   Am7\nOh rei das Nações\n Am7M\nQuem não te louvará?\n     C  G/B  C   D4  (2ª G) D\nPois só Teu Nome é Santo\nTodas as nações virão\nE se prostrarão diante de Ti\nPois os Teus atos de justiça\nSe fizeram manifestos",
+    "atualizado": {
+      "_seconds": 1798352555,
+      "_nanoseconds": 775000000
+    },
+    "id": "254"
   },
   {
+    "id": "255",
+    "cifra": "G          C\nGraça de Deus\n    G              C\nMaravilha que Ele dá\n D/F#      G\nCristo em meu lugar\n  A7          C/D\nE eu livre enfim\nG          C\nGraça que me\n    G            C\nDá tempo para mudar\nD/F#        G\nPerdoa o meu pecar\n  A7           Am7\nE me cobre de amor\n    C/D       D    G\nMe lanço aos Teus pés\n           B7      Em\nCom o que tenho e sou\nD    C     G/B\nOh Deus Maravilhoso\n  Am7  D G   (C G/B Am7 D G)\nQue me amou\nG         C\nAmor de Deus\n G            C\nQue mesmo na dor da cruz\nD/F#       G\nOs lábios de Jesus\n  A7          C/D\nMinistram perdão\nG         C\nGraça e amor\n   G             C\nPoder como eu nunca vi\nD/F#        G\nQuero viver pra Ti\nA7       Am7\nPra Teu louvor",
     "nome": "Graça de Deus",
     "letra": "Graça de Deus\nMaravilha que Ele dá\nCristo em meu lugar\nE eu livre enfim\n\nGraça que me\nDá tempo para mudar\nPerdoa o meu pecar\nE me cobre de amor\n\nMe lanço aos Teus pés\nCom o que tenho e sou\nOh Deus Maravilhoso\nQue me amou\n\nAmor de Deus\nQue mesmo na dor da cruz\nOs lábios de Jesus\nMinistram perdão\n\nGraça e amor\nPoder como eu nunca vi\nQuero viver pra Ti\nPra Teu louvor\n\nMe lanço aos Teus pés\nCom o que tenho e sou\nOh Deus Maravilhoso\nQue me amou",
-    "id": 255
+    "atualizado": {
+      "_seconds": 1798352555,
+      "_nanoseconds": 918000000
+    }
   },
   {
+    "atualizado": {
+      "_seconds": 1798352556,
+      "_nanoseconds": 59000000
+    },
     "nome": "Guia-me",
+    "id": "256",
     "letra": "Guia-me pelas dunas do deserto\nGuia-me sinto o Teu amor bem perto\nGuia-me pela estrada desta vida\nGuia-me até a terra prometida\n\nGuia-me, dá-me forças\nEu Te preciso tanto assim\nUsa-me como quiseres\nPorque Tu és parte de mim\n\nOh Senhor , Teu cajado me consola\nOnde eu for o meu cálice transborda\nFaz-me ser um manancial de calma\nFaz correr águas vivas de minha alma",
-    "id": 256
-  },
-  {
-    "nome": "Guia-me",
-    "letra": "Guia-me pelas dunas do deserto\nGuia-me sinto o Teu amor bem perto\nGuia-me pela estrada desta vida\nGuia-me até a terra prometida\n\nGuia-me, dá-me forças\nEu Te preciso tanto assim\nUsa-me como quiseres\nPorque Tu és tudo pra mim\n\nOh Senhor , Teu cajado me consola\nOnde eu for o meu cálice transborda\nFaz-me ser um manancial de calma\nFaz correr águas vivas de minha alma",
-    "id": 257
+    "cifra": "C          Am           E\nGuia-me pelas dunas do deserto\nF        Dm                   G\nGuia-me sinto o Teu amor bem perto\nC            Am              G\nGuia-me pela estrada desta vida\nF            Dm           G\nGuia-me até a terra prometida\nC             Am\nGuia-me, dá-me forças\n      F        Dm      G\nEu Te preciso tanto assim\nC                 Am\nUsa-me como quiseres\n       F      Dm       G\nPorque Tu és parte de mim\nC               Am           E\nOh Senhor, Teu cajado me consola\nF             Dm               G\nOnde eu for o meu cálice transborda\nC              Am           E\nFaz-me ser um manancial de calma\nF            Dm                 G\nFaz correr águas vivas de minha alma"
   }
 ]

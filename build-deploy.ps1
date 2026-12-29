@@ -86,6 +86,13 @@ foreach ($antigo in "IBBAF-Server.exe", "Letras Betel.lnk") {
     if (Test-Path $caminho) { Remove-Item $caminho -Force }
 }
 
+$chave = Join-Path $server "serviceAccountKey.json"
+if (Test-Path $chave) {
+    Copy-Item $chave (Join-Path $deploy "serviceAccountKey.json") -Force
+} else {
+    Write-Host "AVISO: sem serviceAccountKey.json, o app vai rodar sem Firebase."
+}
+
 Write-Host "7. Criando o launcher..."
 $vbsPath = Join-Path $deploy "Iniciar-IBBAF.vbs"
 @'

@@ -1,7 +1,13 @@
 [
   {
-    "nome": "Kadosh",
+    "cifra": "Am         Dm   G    Am      Esus/A \nKadosh, Kadosh, Kadosh (2x) \nAm    G    Em          Am    Esus/A\nAdonai Elohim Tz’va’ot \n\nAm      Dm  G   Am    Esus/A \nSanto, Santo, Santo (2x) \nAm                             G\nÉ o Senhor, Senhor Deus \nEm             Am   (E)\nDos Exércitos (2x) \n \n     A       G\nQue Era, que É\n    D        A   \nE que há de vir \n",
+    "id": "290",
+    "tom": "Am",
+    "atualizado": {
+      "_seconds": 1798346000,
+      "_nanoseconds": 505000000
+    },
     "letra": "Kadosh, Kadosh, Kadosh (2x)\nAdonai Elohim Tz’va’ot\n\nSanto, Santo, Santo (2x)\nÉ o Senhor, Senhor Deus\nDos Exércitos (2x)\n\nQue Era, que É\nE que há de vir",
-    "id": 290
+    "nome": "Kadosh"
   }
 ]

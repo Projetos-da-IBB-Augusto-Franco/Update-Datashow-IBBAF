@@ -1,297 +1,499 @@
 [
   {
-    "nome": "Tanta Coisa Eu Tenho Feito (Eis-me aqui)",
+    "cifra": "G7+\nTanta coisa eu tenho feito\n       C7+\nPara o meu próprio prazer\n      G7+\nTenho andado a procura\n      C7+\nDo meu próprio bem viver\n   D     Em\nEnquanto existe tanta gente\n   Bm\nAnsiosa por aí\n       C\nNão Te conhecendo\n  Am              D\nAssim como eu conheço a Ti\n     G7+\nO chamado que um dia\n      C7+\nTu fizeste a mim\n      G7+\nE ao qual, sem hesitar\n   C7+\nEu disse: “Sim”\nD  Em\nRessoou em meus ouvidos\n     Bm\nComo na primeira vez\n    C\nE a Ti Jesus\n   Am          D\nEu novamente, digo: “Sim”\n         Em\nEis-me aqui, eu livre estou\n    Bm\nAo Teu dispor\n     C                       G   (B7)\nPara onde Tu quiseres me enviar\n     Em             Bm\nMe coloco submisso a Ti Senhor\n       C              D        G    (B7)\nPara o Teu querer em mim realizar",
     "letra": "Tanta coisa eu tenho feito\nPara o meu próprio prazer\nTenho andado a procura\nDo meu próprio bem viver\nEnquanto existe tanta gente\nAnsiosa por aí\nNão Te conhecendo\nAssim como eu conheço a Ti\n\nO chamado que um dia\nTu fizeste a mim\nE ao qual, sem hesitar\nEu disse: “Sim”\nRessoou em meus ouvidos\nComo na primeira vez\nE a Ti Jesus\nEu novamente, digo sim\n\nEis-me aqui, eu livre estou\nAo Teu dispor\nPara onde Tu quiseres me enviar\nMe coloco submisso a Ti Senhor\nPara o Teu querer em mim realizar",
-    "id": 578
+    "nome": "Tanta Coisa Eu Tenho Feito (Eis-me aqui)",
+    "id": "578",
+    "atualizado": {
+      "_seconds": 1798352587,
+      "_nanoseconds": 574000000
+    }
   },
   {
     "nome": "Tantas Lutas (Deus de Amor)",
+    "atualizado": {
+      "_seconds": 1798352587,
+      "_nanoseconds": 721000000
+    },
     "letra": "Tantas lutas, tantas dores\nNum deserto pareço estar\nMas Te entrego os meus temores\nSei que em Ti, Senhor\nPosso confiar\n\nQuero trazer a memória\nAquilo que me dá esperança (2X)\n\nComo é bom poder pertencer\nA um Deus de amor\nComo é bom poder confiar\nEm Tua fidelidade\nEu descanso em Ti\nEu espero em Ti\nEu Te adoro\nDeus de amor\n\nEm Ti eu posso me alegrar\nCom ousadia declarar\nO Deus a quem eu sirvo\nNunca falhou e não falhará",
-    "id": 579
+    "id": "579",
+    "cifra": "A7M            F#m7(9)\nTantas lutas, tantas dores\n     Bm7      G7(13)\nNum deserto pareço estar\n         A7M           F#m7(9)\nMas Te entrego os meus temores\n          Bm7\nSei que em Ti, Senhor\n      D/E   E\nPosso confiar\nA              E/A\nQuero trazer a memória\nD/A                  D/E\nAquilo que me dá esperança\nA              F#m7\nQuero trazer a memória\nBm7                  D/E  E\nAquilo que me dá esperança\nD/F# E/G# A         E/A                  D9/A\nComo é bom poder pertencer a um Deus de amor\nD/F# E/G# A         C#m        Bm7      C#m7    D7M  F#m7\nComo é bom poder confiar em Tua fi – de – li – da - de\n      D9\nEu descanso em Ti\n     C#m7\nEu espero em Ti\n     Bm7     D/E   E   A\nEu Te adoro, Deus de amor\nC#m7     D                      (E)\nEm       Ti eu posso me alegrar\nF#m7                (C#m7)\nCom ousadia declarar\n  D                 A/C#\nO Deus a quem eu sirvo\nBm      Bm/A            G  D/F# E\nNunca falhou e não falhará"
   },
   {
     "nome": "Te Agradeço oh Pai",
+    "cifra": "G        Bm      C          D\nTe agradeço oh Pai pelo amor derramado\n      G        Bm       C          D\nPela Tua provisão nada tem nos faltado\n      C     D/C          B7        Em\nPela Tua proteção e por Tua misericórdia\n   C    G/B    Am    D   G   (1ª D7) (2ª G7)\nEm tudo Tu és Pai,   Senhor\n       Em       Bm          Em        Bm\nTe agradeço, oh Pai, Te agradeço, oh Filho\n       C           G     C  D   G\nTe agradeço, oh Espírito do Senhor\nD/F#  Em      Bm              Em      Bm\nPelas nossas provações, Pelas nossas famílias\n       C           G     C  D   G\nTe agradeço, oh Espírito do Senhor\nD/F#   Em    Bm          Em    Bm\nPelos nossos irmãos, Pela Tua igreja\n       C           G     C  D   G\nTe agradeço, oh Espírito do Senhor",
+    "atualizado": {
+      "_seconds": 1798361918,
+      "_nanoseconds": 667000000
+    },
     "letra": "Te agradeço oh Pai\nPelo amor derramado\nPela Tua provisão\nNada tem nos faltado\nPela Tua proteção\nE por Tua misericórdia\nEm tudo Tu és Pai, Senhor\n\nTe agradeço, oh Pai\nTe agradeço, oh Filho\nTe agradeço, oh Espírito do Senhor\nPelas nossas provações\nPelas nossas famílias\nTe agradeço, oh Espírito do Senhor\nPelos nossos irmãos\nPela Tua igreja\nTe agradeço, oh Espírito do Senhor",
-    "id": 580
+    "id": "580"
   },
   {
+    "id": "581",
     "nome": "Te Amo Deus ( Tua Bondade)",
-    "letra": "Te Amo Deus\nTua graça nunca falha\nTodos os dias eu estou em tuas mãos\nDesde quando me levanto\nAté eu me deitar\nEu cantarei da bondade de Deus\n\nÉs fiel em todo tempo\nEm todo tempo tu és bom\nTão bom\nCom todo o fôlego que tenho\nEu cantarei da bondade de Deus\n\nTua doce voz\nQue me guia em meio ao fogo\nNa escuridão\nTua presença me consola\nEu sei que és meu pai\nE meu grande amigo és\nE viverei da bondade Deus\n\nTua bondade me seguirá\nMe seguirá, Senhor\n\nEu me rendo a Ti\nTe dou meu ser\nEntrego tudo a Ti",
-    "id": 581
+    "letra": "Te Amo Deus\nTua graça nunca falha\nTodos os dias eu estou em tuas mãos\nDesde quando me levanto\nAté eu me deitar\nEu cantarei da bondade de Deus\n\nÉs fiel em todo tempo\nEm todo tempo tu és bom\nTão bom\nCom todo o fôlego que tenho\nEu cantarei da bondade de Deus\n\nTua doce voz\nQue me guia em meio ao fogo\nNa escuridão\nTua presença me consola\nEu sei que és meu pai\nE meu grande amigo és\nE viverei da bondade Deus\n\nTua bondade me seguirá\nMe seguirá, Senhor\n\nEu me rendo a Ti\nTe dou meu ser\nEntrego tudo a Ti"
   },
   {
-    "nome": "Te Contemplo oh Pai",
+    "cifra": "G9                D/F#\nTe contemplo, oh Pai\n     Em7         Dm7  G7\nNa beleza da Tua santidade\n    C         G/B      Am7            D7\nTe adoro com amor em espírito e em verdade\n      C           G/B       B                Em\nPor aquilo que Tu és eu me prostro aos Teus pés\n     C             Am       D7\nMinistrando a Ti a minha adoração (2X)\nC  D   B   Em      C        D     E7\nSanto, Santo,      Santo és Tu Senhor\nC  D   B   Em      C        D     G\nSanto, Santo,      Santo és Tu Senhor\nG9              D/F#\nTu és minha alegria\n         Em7       Dm7   G7\nE a minha força pra vi-ver\nC            G/B        Am7          D\nSacias minha sede e completas o meu ser\n C              G/B       B           Em\nDentro do meu coração só existe adoração\n     C          Am          D\nEncontraste em mim um trono pra Ti (2X)\nC   D  B  Em       C         D    E7\nDigno, Digno,      Digno és Tu Senhor\nC   D  B  Em       C         D    G\nDigno, Digno,      Digno és Tu Senhor\nC  D   B  Em       C         D    E7\nForte, Forte,      Forte és Tu Senhor\nC  D   B  Em       C         D    G9\nForte, Forte,      Forte és Tu Senhor",
     "letra": "Te contemplo, oh Pai\nNa beleza da Tua santidade\nTe adoro com amor\nEm espírito e em verdade\nPor aquilo que Tu és\nEu me prostro aos Teus pés\nMinistrando a Ti a minha adoração (2X)\n\nSanto, Santo\nSanto és Tu Senhor\n\nTu és minha alegria\nE a minha força pra viver\nSacias minha sede\nE completas o meu ser\nDentro do meu coração\nSó existe adoração\nEncontraste em mim um trono pra Ti (2X)\n\nDigno, Digno\nDigno és Tu Senhor\n\nForte, Forte\nForte és Tu Senhor",
-    "id": 582
+    "nome": "Te Contemplo oh Pai",
+    "id": "582",
+    "atualizado": {
+      "_seconds": 1798352587,
+      "_nanoseconds": 843000000
+    }
   },
   {
-    "nome": "Te Dou Meu Coração",
     "letra": "Te dou meu coração\nE tudo o que há em mim\nEntrego o meu viver\nPor amor a Ti meu Rei\n\nMeus sonhos rendo a Ti\nE meus direitos dou\nO orgulho vou trocar\nPela vida do Senhor\n\nE eu entrego tudo a Ti\nTudo a Ti\n\nEu canto esta canção\nDe entrega a Ti, Jesus\nE o que o mundo dá\nEu deixo aos pés da cruz\n\nPor conhecer a Ti\nAo Teu Nome dar louvor\nSentir Tua alegria\nPartilhando a Tua dor",
-    "id": 583
+    "cifra": "G               D                       C\nTe dou meu coração  E tudo o que há em mim\n              Em         D/F#          G\nEntrego o meu viver Por amor a Ti meu Rei\nG                   D                   C\nMeus sonhos rendo a Ti E meus direitos dou\n                Em         D/F#       G  D/F#\nO orgulho vou trocar Pela vida do Senhor\n  Em D    G         C\nE eu entrego tudo a Ti\n Em    D    (C)\nTudo a Ti\nG               D                       C\nEu canto esta canção De entrega a Ti, Jesus\n                Em       D/F#            G\nE o que o mundo dá Eu deixo aos pés da cruz\nG              D                      C\nPor conhecer a Ti Ao Teu Nome dar louvor\n                Em\nSentir Tua alegria\n        D/F#       G   D/F#\nPartilhando a Tua dor",
+    "nome": "Te Dou Meu Coração",
+    "atualizado": {
+      "_seconds": 1798352588,
+      "_nanoseconds": 37000000
+    },
+    "id": "583"
   },
   {
-    "nome": "Te Exaltamos",
+    "cifra": "D\nTe exaltamos\n             A/C#      Bm  Bm/A\nOh Cordeiro Santo de Deus\n       G         Em       G/A\nE declaramos as Tuas maravilhas\n       D             F#m\nTeu Espírito se manifestará\n        Bm  Bm/A\nNesses dias\n    G        Em             A\nTrazendo vitória as nossas vidas\n         D\nQuem intentará\n                         F#m\nContra o braço forte do Senhor?\n       G    A       F#m  Bm\nQuem impedirá o Seu agir?\n       Em    A    F#m    Bm\nQuem poderá nos resistir\n       Em         Em/D\nSe a Palavra de vitória\n         C7M       G/A\nJá foi liberada a nós",
     "letra": "Te exaltamos\nOh Cordeiro Santo de Deus\nE declaramos as Tuas maravilhas\nTeu Espírito se manifestará\nNesses dias\nTrazendo vitória as nossas vidas\n\nQuem intentará\nContra o braço forte do Senhor?\nQuem impedirá o Seu agir?\nQuem poderá nos resistir\nSe a Palavra de vitória\nJá foi liberada a nós",
-    "id": 584
+    "atualizado": {
+      "_seconds": 1798361918,
+      "_nanoseconds": 968000000
+    },
+    "id": "584",
+    "nome": "Te Exaltamos"
   },
   {
     "nome": "Te Louvamos",
+    "id": "585",
     "letra": "Te louvamos, oh Senhor\nPela graça ministrada a nós\nTe louvamos porque nos fizeste\nCaminhar com os vencedores\n\nTe louvamos oh Senhor\nPelo amor que nos conquistou\nTe louvamos pois quebraste\nOs grilhões que nos separavam\n\nTe louvamos\nPois reinamos sobre a terra\nE quebrados os grilhões\nSomos livres pra adorar\nTe louvamos, Te louvamos\nTe louvamos, Senhor",
-    "id": 585
+    "atualizado": {
+      "_seconds": 1798352588,
+      "_nanoseconds": 181000000
+    },
+    "cifra": "D           D7+\nTe louvamos oh Senhor\n      Am7   D7         G/B\nPela graça        ministrada a nós\n       Gm/C         D         Bm\nTe louvamos porque nos fizeste\n     E7          A7\nCaminhar com os vencedores\nTe louvamos oh Senhor\nPelo amor que nos conquistou\nTe louvamos pois quebraste\nOs grilhões que nos separavam\n       F             G\nTe louvamos pois reinamos sobre a terra\n     C\nE quebrados os grilhões\n      Am             F\nSomos livres pra adorar\n       C            G\nTe louvamos, Te louvamos\n       F    C    Am\nTe louvamos,   Senhor"
   },
   {
-    "nome": "Tem Compaixão de Mim",
+    "id": "586",
     "letra": "Tem compaixão de mim, oh Deus\nE sara minhas feridas, Senhor\nTem compaixão de mim, oh Deus\nE sara minhas feridas, Senhor\n\nRestaura minha vida e renova o teu poder\nRefrigera a minha alma e cura-me\n\nFaz transbordar o teu Espirito e dá-me a tua unção\nDerrama do teu oléo\nAcende a chama do altar, eu venho me entregar\nProstrado aos Teus pés\n\nTem compaixão de mim, oh Deus\nE usa a minha vida, Senhor",
-    "id": 586
+    "nome": "Tem Compaixão de Mim"
   },
   {
-    "nome": "Tende Em Vós O Mesmo Coração De Cristo",
+    "id": "587",
     "letra": "Tende em vós o mesmo coração de Cristo\nQue mesmo sendo Deus não tirou proveito disso\nAntes a si mesmo se esvaziou, e como servo\nSemelhante aos homens se tornou\nE como homem se humilhou\nObediente ao Pai na cruz se entregou\n\nE toda língua confessará que Cristo é o Senhor\nE todo joelho se dobrará diante do Cordeiro de Deus\nAleluia\n\nTende em vós o mesmo coração de Cristo\nQue mesmo sendo Deus não tirou proveito disso\nFoi pela cruz que Deus O exaltou\nLhe deu um Nome acima de todos\n\nGlória, Honra, Poder e Majestade, sejam dadas ao Rei, Jesus",
-    "id": 587
+    "nome": "Tende Em Vós O Mesmo Coração De Cristo"
   },
   {
+    "id": "588",
     "nome": "Tenho Ouvido, oh Senhor",
-    "letra": "Tenho ouvido, oh Senhor, a Tua Palavra\nSobre os Teus justos juízos contra as nações\nSobre a torre de vigia aguardo a resposta\nE alarmado eu clamo a Ti:\nTem compaixão de Israel\nVem Senhor\n\nOh, aviva-nos, aviva-nos\nAviva-nos!\n\nChorem os sacerdotes e ministros do Senhor\nEntre o pórtico e o altar prostrados em oração\nO Senhor Compassivo é Benigno e faz misericórdia\nÉ tardio em irar-se e pronto a perdoar\nVem Senhor, e responde o clamor\nVem Senhor\n\nOh, aviva-nos, aviva-nos\nAviva-nos!\n\nQuem sabe não se voltará\nE sobre a igreja deixará uma benção\nUma oferta de amor derramando o Espírito\nEnquanto clamamos:\n“Vem Senhor”\n\nOh, aviva-nos, aviva-nos\nAviva-nos!",
-    "id": 588
+    "letra": "Tenho ouvido, oh Senhor, a Tua Palavra\nSobre os Teus justos juízos contra as nações\nSobre a torre de vigia aguardo a resposta\nE alarmado eu clamo a Ti:\nTem compaixão de Israel\nVem Senhor\n\nOh, aviva-nos, aviva-nos\nAviva-nos!\n\nChorem os sacerdotes e ministros do Senhor\nEntre o pórtico e o altar prostrados em oração\nO Senhor Compassivo é Benigno e faz misericórdia\nÉ tardio em irar-se e pronto a perdoar\nVem Senhor, e responde o clamor\nVem Senhor\n\nOh, aviva-nos, aviva-nos\nAviva-nos!\n\nQuem sabe não se voltará\nE sobre a igreja deixará uma benção\nUma oferta de amor derramando o Espírito\nEnquanto clamamos:\n“Vem Senhor”\n\nOh, aviva-nos, aviva-nos\nAviva-nos!"
   },
   {
+    "atualizado": {
+      "_seconds": 1798352588,
+      "_nanoseconds": 322000000
+    },
+    "id": "589",
+    "cifra": "A              E/G#   F#m\nTenho prazer em Ti, Senhor\n     D            E\nMas quero Te agradar\n              A   E/G#    F#m\nQuando eu chegar diante de Ti\n      Bm               E\nE me prostrar e Te dizer:\nA           D       A   (E)\nEstou limpo, estou limpo\nA             E/G#     F#m\nSe no caminho eu tropeçar\n    D           E                A\nEu sei que Teu sangue pode me limpar\n    D                 E\nEu vou me aproximar de Ti\n   A    E/G#  F#m       Bm   D       A\nE quero Te dizer: Estou limpo, estou limpo\n D         E    A  E/G#    F#m\nVou Te adorar, vou Te bendizer\nBm        E           A   (Em A7)\nTua graça basta para mim\n D         E     A   E/G#   F#m\nVou Te exaltar, quero Te dizer:\n Bm              E           A\nTens um trono dentro do meu ser",
     "nome": "Tenho Prazer em Ti (Está Limpo)",
-    "letra": "Tenho prazer em Ti, Senhor\nMas quero Te agradar\nQuando eu chegar diante de Ti\nE me prostrar e Te dizer:\nEstou limpo, estou limpo\n\nSe no caminho eu tropeçar\nEu sei que Teu sangue pode me limpar\nEu vou me aproximar de Ti\nE quero Te dizer\nEstou limpo, estou limpo\n\nVou Te adorar, vou Te bendizer\nTua graça basta para mim\nVou Te exaltar, quero Te dizer:\nTens um trono dentro do meu ser",
-    "id": 589
+    "letra": "Tenho prazer em Ti, Senhor\nMas quero Te agradar\nQuando eu chegar diante de Ti\nE me prostrar e Te dizer:\nEstou limpo, estou limpo\n\nSe no caminho eu tropeçar\nEu sei que Teu sangue pode me limpar\nEu vou me aproximar de Ti\nE quero Te dizer\nEstou limpo, estou limpo\n\nVou Te adorar, vou Te bendizer\nTua graça basta para mim\nVou Te exaltar, quero Te dizer:\nTens um trono dentro do meu ser"
   },
   {
-    "nome": "Terra e Céu",
+    "id": "590",
     "letra": "Terra e céu\nProclamam o Teu louvor\nMaravilhas e poder\nGlória e majestade ao Rei dos reis\nSenhor da vida\nE das riquezas insondáveis\nQuão magnificente\nÉ o Teu Nome, oh Senhor\nNos inclinamos e adoramos\nPorque és digno, és vencedor\nVenceste a morte\nE da vida és Senhor",
-    "id": 590
+    "nome": "Terra e Céu"
   },
   {
-    "nome": "Teu Fluir é Melhor",
+    "id": "591",
+    "atualizado": {
+      "_seconds": 1798361918,
+      "_nanoseconds": 816000000
+    },
+    "cifra": "G      D        C  Em  Am\nTeu fluir é melhor\n       Em          D\nDo que tudo que conheço\nG      D       C     Em Am\nTua Presença é maior\n       Em         D\nDo que tudo que desejo\n            C                 G\nTudo o que posso é render-me a Ti\n              Am              Em             D\nE dizer que eu Te amo, que eu Te amo, meu Jesus\n            C                          G\nTudo o que posso é render-me aos Teus pés\n               Am             Em             D\nE dizer que eu Te amo, que eu Te amo, meu Jesus\nG      D      C     Em Am\nO meu Deus Te ungiu\n      Em        D\nCom o óleo da alegria\nG      D           C     Em  Am\nTeu perfume é para o Pai\n        Em               D\nMais perfeito que o das flores\n               C                          G\nTudo o que eu quero é recostar-me no Teu peito\n                        Am     Em                D\nDescansar entre os Teus braços e mergulhar no Teu amor\n               C                        G\nTudo o que eu quero é caminhar junto Contigo\n                 Am      Em                 D\nDescansar em Tua vontade e mergulhar no Teu amor",
     "letra": "Teu fluir é melhor\nDo que tudo que conheço\nTua Presença é maior\nDo que tudo que desejo\n\nTudo o que posso é render-me a Ti\nE dizer que eu Te amo\nQue eu Te amo, meu Jesus\nTudo o que posso é render-me aos Teus pés\nE dizer que eu Te amo\nQue eu Te amo, meu Jesus\n\nO meu Deus Te ungiu\nCom o óleo da alegria\nTeu perfume é para o Pai\nMais perfeito que o das flores\n\nTudo o que eu quero\nÉ recostar-me no Teu peito\nDescansar entre os Teus braços\nE mergulhar no Teu amor\nTudo o que eu quero\nÉ caminhar junto Contigo\nDescansar em Tua vontade\nE mergulhar no Teu amor",
-    "id": 591
+    "nome": "Teu Fluir é Melhor"
   },
   {
-    "nome": "Teu Povo Te Louva",
     "letra": "Teu povo Te louva, Oh Senhor\nTeu povo Te exalta com louvores\nEm adoração a Ti, Senhor\nEntrego meu coração\n\nTu és a esperança desse mundo\nTe adoro Senhor com amor profundo\nTu és a razão da minha vida\nSem Ti nada sou\nAleluia! Aleluia!\nPara sempre louvarei a Ti, Jesus\nTe todo meu coração",
-    "id": 592
+    "nome": "Teu Povo Te Louva",
+    "id": "592"
   },
   {
-    "nome": "Teu Santo Filho Sem Pecar (Cordeiro de Deus)",
     "letra": "Teu Santo Filho sem pecar\nFoi enviado pra levar\nUm peso que era todo meu\nE se tornar Cordeiro de Deus\n\nO seu presente de amor\nFoi rejeitado pelos seus\nHumilde Rei nada falou\nE assim se fez Cordeiro de Deus\n\nCordeiro de Deus tão puro és\nVou te adorar e te exaltar\nCom sangue vem lavar meu ser\nMeu Cristo és Cordeiro de Deus\n\nPerdido estava sem saber\nMas me atraíste a teu ser\nE hoje sou um servo Teu\nPra teu louvor Cordeiro de Deus\n\nCordeiro de Deus tão puro és\nVou te adorar e te exaltar\nCom sangue vem lavar meu ser\nMeu Cristo és Cordeiro de Deus\n\nCom sangue vem lavar meu ser\nMeu Cristo és Cordeiro de Deus",
-    "id": 593
+    "nome": "Teu Santo Filho Sem Pecar (Cordeiro de Deus)",
+    "id": "593"
   },
   {
-    "nome": "Teus Olhos Me Procuram",
+    "id": "594",
+    "cifra": "F9add              C/E\nTeus olhos me procuram\n     Dm7  C         Bb9add\nOnde estou? Como estou?\nF9add          C/E\nA Tua voz me chama\n     Dm7  C           Bb9add\nOnde estás? Meu filho onde estás?\nF9add             C/E\nTua mão vem me tocar\n     Dm7  C       Bb9add\nOnde estás? Filha onde estás?\nF9add            C/E\nCristo vem me tocar\n          Dm7         C      Bb9add\nSei que eu fugi, mas quero voltar\nF9add           C/E\nCristo vem me tocar\n          Dm7        C       Bb9add\nEu me escondi, mas quero Te achar\nG               D/F#\nFilho, vim te encontrar\n      Em7   Dm7      C\nEstou aqui, vim te amar\n      G             D/F#\nFilha, vim te encontrar\n      Em7   Dm7     Fsus  C\nEstou aqui, vim te amar\nG   Dm7    C\nVim te buscar\nVim te encontrar\nVim restaurar\nVim te amar",
     "letra": "Teus olhos me procuram\nOnde estou? Como estou?\nA Tua voz me chama\nOnde estás? Meu filho onde estás?\nTua mão vem me tocar\nOnde estás? Filha onde estás?\n\nCristo vem me tocar\nSei que eu fugi, mas quero voltar\nCristo vem me tocar\nEu me escondi, mas quero Te achar\n\nFilho, vim te encontrar\nEstou aqui, vim te amar\nFilha, vim te encontrar\nEstou aqui, vim te amar\n\nVim te buscar\nVim te encontrar\nVim restaurar\nVim te amar",
-    "id": 594
+    "atualizado": {
+      "_seconds": 1798352588,
+      "_nanoseconds": 462000000
+    },
+    "nome": "Teus Olhos Me Procuram"
   },
   {
-    "nome": "Teus Olhos Revelam que Eu",
+    "cifra": "C7+                      G/B\nTeus olhos revelam que eu\nAm\nNada posso esconder\n            Fmaj7     Dm7             G4  G\nQue não sou nada sem Ti,     Fiel Senhor\nC7+                 G/B\nTudo Tu sabes de mim\n       Am\nQuando sondas o meu coração\n      Fmaj7       Dm7\nE que tudo podes ver\n               G\nBem dentro de mim\nC/E         F         C/E     F\nLeva minha vida a uma só verdade\n     C/E         F        Dm7        G  (Am G/B)\nQue quando me sondas nada posso ocultar\nC7+      G/B        Am7           Em        Fadd2\nSei que Tua fidelidade leva minha vida mais além\n           Dm7        G   (Am G/B)\nDo que eu posso imaginar\nC7+      G/B       Am7            Em          Fadd2\nSei e não posso negar que os Teus olhos sobre mim\nG                            C            (Prepa.           A)\nMe enchem da Tua paz\nD7+      A/C#       Bm7           F#m        Gadd2\nSei que Tua fidelidade leva minha vida mais além\n           Em7        A   (Bm A/C#)\nDo que eu posso imaginar\nD7+       A/C#        Bm7         F#m          Gadd2\nSei e não posso negar que os Teus olhos sobre mim\n   A              D   (Final: A/C# Bm7)\nMe enchem da Tua paz",
     "letra": "Teus olhos revelam que eu\nNada posso esconder\nQue não sou nada sem Ti,\nFiel Senhor\n\nTudo Tu sabes de mim\nQuando sondas o meu coração\nE que tudo podes ver\nBem dentro de mim\n\nLeva minha vida\nA uma só verdade\nQue quando me sondas\nNada posso ocultar\n\nSei que Tua fidelidade\nLeva minha vida mais além\nDo que eu posso imagina\nSei e não posso negar\nQue os Teus olhos sobre mim\nMe enchem da Tua paz",
-    "id": 595
-  },
-  {
     "nome": "Teus Olhos Revelam que Eu",
-    "letra": "Teus olhos revelam que eu\nNada posso esconder\nQue não sou nada sem Ti\nFiel Senhor!\n\nTudo sabes de mim\nQuando sondas o meu coração\nE que tudo podes ver\nBem dentro de mim\n\nLeva minha vida\nA uma só verdade\nPois quando me sondas\nNada posso ocultar\n\nSei que a Tua fidelidade\nLeva minha vida mais além\nDo que eu posso imaginar\nSei que não posso negar\nQue os Teus olhos sobre mim\nMe enchem da Tua paz",
-    "id": 596
+    "id": "595",
+    "atualizado": {
+      "_seconds": 1798352588,
+      "_nanoseconds": 745000000
+    }
   },
   {
-    "nome": "Teus Pensamentos Para Mim (Há um Futuro)",
+    "cifra": "A         E             D          E\nTeus pensamentos para mim São pensamentos de paz\nA          E        D        E\nEu sei que Tu farás em mim Aquilo que Te apraz\nF#m E       D          F#m  E      D\nHá um futuro, vou descansar meu futuro\nA          E          D              E\nBem sei que tudo podes fazer aos filhos amados\nA           E              D             E\nTeus planos vão se cumprir Jamais serão frustrados\nF#m E       D          F#m  E      D\nHá um futuro, vou descansar meu futuro\nA      E            F#m     D             A\nSe eu abrir meu coração E buscar o meu Senhor\n         E        Bm                D             A\nAs circunstâncias não me assustam E eu me entrego ao Teu louvor\nA      E           F#m      D           A\nSe eu abrir meu coração E buscar o meu Senhor\n      E          Bm                  D         A\nTua Palavra me assegura Que Tu estás ao meu favor\nA         E               D           E\nTua vontade é boa, perfeita e agradável\nA           E              D            E\nTeus planos vão se cumprir Pois só Tu és Imutável\nF#m E       D          F#m  E      D\nHá um futuro, vou descansar meu futuro",
     "letra": "Teus pensamentos para mim\nSão pensamentos de paz\nEu sei que Tu farás em mim\nAquilo que Te apraz\nHá um futuro, vou descansar meu futuro\n\nBem sei que tudo podes fazer aos filhos amados\nTeus planos vão se cumprir\nJamais serão frustrados\nHá um futuro, vou descansar meu futuro\n\nSe eu abrir meu coração\nE buscar o meu Senhor\nAs circunstâncias não me assustam\nE eu me entrego ao teu louvor\n\nSe eu abrir meu coração\nE buscar o meu Senhor\nTua Palavra me assegura\nQue Tu estás ao meu favor\n\nTua vontade é boa, perfeita e agradável\nTeus planos vão se cumprir\nPois só Tu és Imutável\nHá um futuro, vou descansar meu futuro",
-    "id": 597
+    "atualizado": {
+      "_seconds": 1798352588,
+      "_nanoseconds": 600000000
+    },
+    "nome": "Teus Pensamentos Para Mim (Há um Futuro)",
+    "id": "597"
   },
   {
-    "nome": "Toca em mim, Jesus",
     "letra": "Toca em mim, Jesus\nToca em mim, Jesus\n\nToca em mim\nToca em mim\n\nAos Teus pés, Senhor\nVenho me prostrar\n\nPurifica-me, oh Senhor Jesus\nPurifica-me, oh Senhor Jesus\n\nSantifica-me, oh Senhor Jesus\nSantifica-me, oh Senhor Jesus",
-    "id": 598
+    "id": "598",
+    "nome": "Toca em mim, Jesus"
   },
   {
     "nome": "Tocou-me",
     "letra": "Tocou-me, Jesus, tocou-me\nDe paz Ele encheu meu coração\nQuando o Senhor Jesus me tocou\nLivrou-me da escuridão\n\nAlgemado por um peso\nOh! Quão triste eu andei\nAté sentir a mão de Cristo\nNão sou mais como eu era, eu sei!\n\nTocou-me, Jesus, tocou-me\nDe paz Ele encheu meu coração\nQuando o Senhor Jesus me tocou\nLivrou-me da escuridão!\n\nDesde que encontrei a Cristo\nE senti seu terno amor\nEu tenho achado paz e vida\nPra sempre eu cantarei em seu louvor!\n\nTocou-me, Jesus, tocou-me\nDe paz Ele encheu meu coração\nQuando o Senhor Jesus me tocou\nLivrou-me da escuridão!",
-    "id": 599
+    "id": "599"
   },
   {
+    "atualizado": {
+      "_seconds": 1798352588,
+      "_nanoseconds": 862000000
+    },
     "nome": "Toda Glória",
-    "letra": "Toda glória\nSeja ao Rei de Israel\n\nTodo brado de louvor\nCanto de adoração\nHonra, força e poder\nToda nossa expressão\nSejam só a Deus\nSó a Deus   (2x)",
-    "id": 600
+    "id": "600",
+    "cifra": "C     Em\nToda glória\n F             G   C\nSeja ao Rei de Israel\n       Am\nTodo brado de louvor\n      Em\nCanto de adoração\n         Am\nHonra, força e poder\n      Em\nToda nossa expressão\n       F        G\nSejam só a Deus\n      C   Am   (G Am G/B)\nSó a Deus (2x)",
+    "letra": "Toda glória\nSeja ao Rei de Israel\n\nTodo brado de louvor\nCanto de adoração\nHonra, força e poder\nToda nossa expressão\nSejam só a Deus\nSó a Deus   (2x)"
   },
   {
+    "atualizado": {
+      "_seconds": 1798352588,
+      "_nanoseconds": 993000000
+    },
+    "id": "601",
+    "cifra": "G    D/F#      Em\nToda glória e majestade\n      Bm        C     (C G/B Am)\nSó pertencem a Jesus\nD/F#     C/E  D/F#\nO Rei dos reis\nG    D/F#      Em\nO poder e autoridade\n         Bm        C  (C G/B Am)\nForam dados para Ele\nD/F#\nAleluia!\nD                   Em    (G D/F# Em)\nO Cordeiro que foi morto\nD                    Em  (G D/F# Em)\nMas que Deus ressuscitou\nD#º              Em   (G D/F# Em)\nExaltado e adorado\nD#º                 Em\nVive, reina e é Senhor\n    D/F#           G              D         Em\nPelos séculos dos séculos (Toda glória e majestade...)\nG    D/F#\nOh, aleluia             (110 – 18 – 17 – 18 – 17 – 13)\n  Em     Bm\nOh, aleluia\nC  (C G/B Am)     D\nEle é digno de louvor!\nG    D/F#\nOh, aleluia\n  Em     Bm\nOh, aleluia\nC (C G/B Am)     D\nDemos glória ao Senhor!",
     "nome": "Toda glória e majestade",
-    "letra": "Toda glória e majestade só pertencem a Jesus\nO Rei dos reis\nO poder e autoridade foram dados para Ele\nAleluia!\n\nO Cordeiro que foi morto\nMas que Deus ressuscitou\nExaltado e adorado\nVive, reina e é Senhor\nPelos séculos dos séculos\n\nToda glória e majestade só pertencem a Jesus\nO Rei dos reis\nO poder e autoridade foram dados para Ele\nAleluia!\n\nOh, aleluia\nOh, aleluia\nEle é digno de louvor\n\nOh, aleluia\nOh, aleluia\nDamos glória ao Senhor",
-    "id": 601
+    "letra": "Toda glória e majestade só pertencem a Jesus\nO Rei dos reis\nO poder e autoridade foram dados para Ele\nAleluia!\n\nO Cordeiro que foi morto\nMas que Deus ressuscitou\nExaltado e adorado\nVive, reina e é Senhor\nPelos séculos dos séculos\n\nToda glória e majestade só pertencem a Jesus\nO Rei dos reis\nO poder e autoridade foram dados para Ele\nAleluia!\n\nOh, aleluia\nOh, aleluia\nEle é digno de louvor\n\nOh, aleluia\nOh, aleluia\nDamos glória ao Senhor"
   },
   {
-    "nome": "Todo o Poder (Jesus é o Rei da Glória)",
+    "cifra": "G                  G/B               C\nTodo o poder Te foi dado no céu e na Terra\n G               D      G   (D C)\nTodo o poder Te foi dado\n G            G/B                     C\nDeus o Pai Te exaltou sobre todas as coisas\n G            D      G   (D C)\nDeus o Pai Te exaltou\nEm             C      Em             C\nManifestado na carne, Justificado em Espírito\nEm                  D/F#\nVisto dos anjos, pregado aos gentios\n G        G/B    C   Em     D4   G   (D E)\nCrido no mundo e recebido na glória\n     A     A/C#           D       Esus E\nLevantai, oh portas, as vossas cabeças\n      A       A/C#          D   E\nLevantai-vos, oh entradas eternas\n    F#m              D\nE entrará o Rei da Glória\n       F#m           B7\nQuem é este Rei da glória?\n           Bm7          A/C#   D\n(1º vez) O Senhor Forte e Poderoso\nBm7            A/C#           D    E    A     (Repete o refrão: E D)\nO Senhor Poderoso na guerra\n            Bm7       A/C#    D\n(2º vez) O Senhor dos Exércitos\nBm7      A/C#    D  E  A     (Prep. C + Intro: G C G D Início)\nEle é o Rei da Glória\nA D E\nJesus (2x)\nF#m          D\nEle é o Rei, Ele é o Rei\nA       F#m    Esus  A\nEle é o Rei da Glória",
+    "atualizado": {
+      "_seconds": 1798352589,
+      "_nanoseconds": 258000000
+    },
+    "id": "602",
     "letra": "Todo o poder Te foi dado no céu e na terra\nTodo o poder Te foi dado\nDeus o Pai Te exaltou sobre todas as coisas\nDeus o Pai Te exaltou\n\nManifestado na carne\nJustificado em Espírito\nVisto dos anjos, pregado aos gentios\nCrido no mundo e recebido na glória\n\nLevantai, oh portas, as vossas cabeças\nLevantai-vos, oh entradas eternas\nE entrará o Rei da Glória\nQuem é este Rei da glória?\nO Senhor Forte e Poderoso\nO Senhor Poderoso na guerra\n\nLevantai, oh portas, as vossas cabeças\nLevantai-vos, oh entradas eternas\nE entrará o Rei da Glória\nQuem é este Rei da glória?\nO Senhor dos Exércitos\nEle é o Rei da Glória\n\nJesus, Jesus\nEle é o Rei, Ele é o Rei\nEle é o Rei da Glória",
-    "id": 602
+    "nome": "Todo o Poder (Jesus é o Rei da Glória)"
   },
   {
     "nome": "Todo Ser Que Vive",
+    "id": "603",
     "letra": "Todo ser que vive\nLouve ao Nome do Senhor\nToda criatura venha e prostre-se aos Seus pés\n\nAo som da Sua voz\nO universo se refaz\nNão há outro nome comparado ao Grande Eu Sou\n\nE mesmo sendo pó\nCom tudo que há em mim confessarei\nQue céus e terra passarão\nMas o Teu nome é Eterno\n\nTodo joelho dobrará\nAo ouvir Teu nome\nTeu Santo nome\n\nTodo ser confessará\nLouvado seja o Teu nome\nTeu Santo nome\n\nTodo ser que vive, louve ao nome do Senhor\nNão há outro nome comparado ao Grande Eu Sou",
-    "id": 603
+    "atualizado": {
+      "_seconds": 1798352589,
+      "_nanoseconds": 117000000
+    },
+    "cifra": "Intro: C7+ G G D/F# (Pause)\n           C7+\nTodo ser que vive\n            G\nLouve ao Nome do Senhor\n         C7+                               G   D/F#\nToda criatura venha e prostre-se aos Seus pés\n         Am7\nAo som da Sua voz\n        Em\nO universo se refaz\n              C                           G  (G D/F#)\nNão há outro nome comparado ao Grande Eu Sou\nAm            C\nE mesmo sendo pó\n              G                D  D9\nCom tudo que há em mim confessarei\nAm                C\nQue céus e terra passarão\n       G            D  D9\nMas o Teu nome é Eterno\nEm             C\nTodo joelho dobrará\n          G\nAo ouvir Teu nome\nD    (53 52- 63 62)\nTeu Santo nome\nEm             C\nTodo ser confessará\n                G\nLouvado seja o Teu nome\n          D9\nTeu Santo nome\n(Repete) E mesmo sendo pó...\n(Final)\n            C7+                      G\nTodo ser que vive, louve ao nome do Senhor\n              C                           G\nNão há outro nome comparado ao Grande Eu Sou"
   },
   {
+    "atualizado": {
+      "_seconds": 1798352589,
+      "_nanoseconds": 396000000
+    },
     "nome": "Toma o Teu lugar",
     "letra": "Toma o Teu lugar, toma o Teu lugar\nLugar de Honra, lugar de Glória\nSenhor Jesus, toma o Teu lugar\n\nUm trono de louvor, preparamos para Ti\nTrono de Honra, trono de Glória\nSenhor Jesus, toma o Teu lugar\n\nEntronizado entre os louvores\nEntre os louvores do teu povo\nSopra sobre nós, pois só pra Te adorar\nEstamos hoje aqui\n\nSim Tu és Santo, Tu que habitas\nEntre os louvores da Tua Igreja\nTudo é para Ti, só pra Te adorar\nEstamos nós aqui, Senhor",
-    "id": 604
+    "id": "604",
+    "cifra": "G     D/F#     Em     C      Am7     D4 D7\nToma o Teu lugar,     toma o Teu lugar\nG        D/F#   Em7          D/E\nLugar de Honra, lugar de Glória\nC      Am7      C/D         D4\nSenhor Jesus, toma o Teu lugar\nG           D/F#  Em      C    Am7       D4  D7\nUm trono de louvor,       preparamos para Ti\nG        D/F#   Em         D/E\nTrono de Honra, trono de Glória\nC      Am7    C       D     Dm7 (G Am  G/B)\nSenhor Jesus, toma o Teu lugar\nC7+                  D/C\nEntronizado entre os louvores\nC7+                      D/C\nEntre os louvores do teu povo\nBm   Bm7    Em       Bm   Bm7      Em\nSopra sobre nós, pois só pra Te adorar\nAm      Am7    D\nEstamos hoje aqui\nC7+             D/C\nSim Tu és Santo, Tu que habitas\nC7+               D/C\nEntre os louvores da Tua Igreja\nBm   Bm7   Em   Bm   Bm7     Em\nTudo é para Ti, só pra Te adorar\nAm      Am7       D4  G\nEstamos nós aqui, Senhor"
   },
   {
     "nome": "Tu Es a Luz Que Brilha",
-    "letra": "Tu és a luz que brilha sobre a escuridão\nTu és a paz que acalma todo coracção\nÉs o pão do faminto, a força do aflito\nE nós somos teus pés e tuas mãos\n\nSomos teu povo, a tua igreja\nTua luz brilha sobre nós\nO mesmo corpo, um só Espírito\nUm Senhor e Rei\n\nFaça Tua vontade através de nós\nQue o Teu Reino venha\nQue o Teu Reino venha\n\nTu és a luz que brilha sobre a escuridão\nTu és a paz que acalma todo coracção\nÉs o pão do faminto, a força do aflito\nE nós somos teus pés e tuas mãos\n\nTua verdade sempre permanecerá\nDo Teu amor quem poderá nos separar\nÉs fiel e pra sempre, teu povo sustenta\nE então o mundo inteiro verá\nO poder do Grande Rei\n\nJustiça e paz se encontram\nE nasce a alegria\nEste é o Teu Reino\nEste é o Teu Reino\n\nJustiça e paz se encontram\nE nasce a alegria\nEste é o Teu Reino\nEste é o Teu Reino de amor\n\nTu és a luz que brilha sobre a escuridão (Tu és a paz)\nTu és a paz que acalma todo coracção\nÉs o pão do faminto, a força do aflito\nE nós somos teus pés e tuas mãos\n\nTua verdade sempre permanecerá\nDo Teu amor quem poderá nos separar\nÉs fiel e pra sempre, teu povo sustenta\nE então o mundo inteiro verá",
-    "id": 605
+    "id": "605",
+    "letra": "Tu és a luz que brilha sobre a escuridão\nTu és a paz que acalma todo coracção\nÉs o pão do faminto, a força do aflito\nE nós somos teus pés e tuas mãos\n\nSomos teu povo, a tua igreja\nTua luz brilha sobre nós\nO mesmo corpo, um só Espírito\nUm Senhor e Rei\n\nFaça Tua vontade através de nós\nQue o Teu Reino venha\nQue o Teu Reino venha\n\nTu és a luz que brilha sobre a escuridão\nTu és a paz que acalma todo coracção\nÉs o pão do faminto, a força do aflito\nE nós somos teus pés e tuas mãos\n\nTua verdade sempre permanecerá\nDo Teu amor quem poderá nos separar\nÉs fiel e pra sempre, teu povo sustenta\nE então o mundo inteiro verá\nO poder do Grande Rei\n\nJustiça e paz se encontram\nE nasce a alegria\nEste é o Teu Reino\nEste é o Teu Reino\n\nJustiça e paz se encontram\nE nasce a alegria\nEste é o Teu Reino\nEste é o Teu Reino de amor\n\nTu és a luz que brilha sobre a escuridão (Tu és a paz)\nTu és a paz que acalma todo coracção\nÉs o pão do faminto, a força do aflito\nE nós somos teus pés e tuas mãos\n\nTua verdade sempre permanecerá\nDo Teu amor quem poderá nos separar\nÉs fiel e pra sempre, teu povo sustenta\nE então o mundo inteiro verá"
   },
   {
     "nome": "Tu Es Digno de Glória (Digno de Tudo)",
     "letra": "Tu És digno de glória\nTu És digno de adoração\nPorque tudo vem de Ti\nE tudo é para Ti\nTu és digno de tudo\n\nTu És digno de honra\nTu és digno de louvor\nPorque tudo vem de Ti\nE tudo é para Ti\nTu és  digno de tudo\n\nE eu Te exalto, eu Te exalto\nEu Te exalto, oh Senhor\n\nTu És digno de glória\nTu És digno de adoração",
-    "id": 606
+    "id": "606"
   },
   {
-    "nome": "Tu Estás Assentado No trono (Alfa e Ômega)",
+    "cifra": "A7+  C#m   Cm Bm  E        D  A7+\nTu estás assentado     no trono\nF#m       Bm     C#m D Bm   E\nSempre reinando, Sobera - ano\nA7+ C#m Cm Bm   E             D  A7+\nAnjos cantando,     homens louvando\nF#m     Bm   C#m    D  Bm E\nDeus reunido com Seu povo\nD/F# E/G# A C#7  F#m  (G#m)          A  (Em  A7)\nOh Alfa, Ômega, Cristo,           Filho\n    D       A F#m   Bm  C#m  D  E  A\nOh vem, oh vem, oh vem, Senhor Jesus\nA7+ C#m   Cm   Bm   E         D  A7+\nConfiante eu espero     a Tua volta\nF#m       Bm  C#m   D  Bm   E\nO grande dia em que Tu virás\nA7+ C#m Cm  Bm   E                    D  A7+\nEntão subiremos,          Contigo estaremos\nF#m   Bm   C#m   D  Bm  E\nPara sempre, Aleluia!\nD/F# E/G# A C#7    F#m  (G#m)       A   (Em A7)\nMaranata, Cristo, Filho,           Mestre\n     D       A F#m  Bm  C#m  D  E  A\nOh vem, oh vem, oh vem, Senhor Jesus",
     "letra": "Tu estás assentado no trono\nSempre reinando, Soberano\nAnjos cantando, homens louvando\nDeus reunido com Seu povo\n\nOh Alfa, Ômega, Cristo, Filho\nOh vem, oh vem, oh vem, Senhor Jesus\n\nConfiante eu espero a Tua volta\nO grande dia em que Tu virás\nEntão subiremos, Contigo estaremos\nPara sempre, Aleluia!\n\nMaranata, Cristo, Filho, Mestre\nOh vem, oh vem, oh vem, Senhor Jesus",
-    "id": 607
+    "nome": "Tu Estás Assentado No trono (Alfa e Ômega)",
+    "atualizado": {
+      "_seconds": 1798352589,
+      "_nanoseconds": 537000000
+    },
+    "id": "607"
   },
   {
-    "nome": "Tu Não Habitas em Tendas (Incomparável)",
     "letra": "Tu não habitas em tendas\nNem em templos feitos por mãos\nEterno, Perfeito, Principio e Fim\nAcima das religiões\n\nNão há nada no céu\nNa terra ou no mar\nSemelhante a Ti, Senhor\nTua imagem está revelada em nós\nExpressão do Teu amor\n\nIncomparável, Senhor Tu és\nTua voz ressoa como um trovão\nE as nuvens são o pó dos Teus pés\n\nIncomparável, Senhor Tu és\nMinh’alma está apegada a Ti\nSenhor incomparável és",
-    "id": 608
+    "id": "608",
+    "cifra": "A       E/A\nTu não habitas em tendas\n       D/A              E4\nNem em templos feitos por mãos\nA           E/A\nEterno, Perfeito, Principio e Fim\n D/A           E4\nAcima das religiões\n       F#m\nNão há nada no céu\n   C#m\nNa terra ou no mar\n    D               A\nSemelhante a Ti, Senhor\n     F#m          D\nTua imagem está revelada em nós\nB7                D/E\nExpressão do Teu amor\n       A    C#m   F#m       D    E\nIncompará – aaa - vel, Senhor Tu és\n     D      E/D   C#m   F#m\nTua voz ressoa como um trovão\n      D           Bm         D/E\nE as nuvens são o pó dos Teus pés\n       A    C#m   F#m       D    E\nIncompará – aaa - vel, Senhor Tu és\n     D      E/D C#m    F#m\nMinh’alma está apegada a Ti\n   Bm       D/E     A\nSenhor incomparável és",
+    "atualizado": {
+      "_seconds": 1798352589,
+      "_nanoseconds": 664000000
+    },
+    "nome": "Tu Não Habitas em Tendas (Incomparável)"
   },
   {
-    "nome": "Tu Que Estás Assentado (Enche Este Lugar)",
+    "atualizado": {
+      "_seconds": 1798352589,
+      "_nanoseconds": 805000000
+    },
+    "id": "609",
+    "cifra": "G        D/F#           Em      C\nTu que estás assentado acima dos querubins\n         G         D/F#              Em     C\nTu que estás entronizado em meio aos serafins\n     G                   D/F#\nTu que és aclamado por anjos\n          Em   C\nVem neste lugar!\n         G        D/F#                Em     C\nTu que estás assentado sobre um Trono de Glória\n         G        D/F#                       Em      C\nTu que estás entronizado sobre os louvores do Teu povo\n     G                    D/F#\nTu que és aclamado por Tua Igreja\n          Em   C\nVem neste lugar!\n             G   D/F#\nVem neste luga - ar\n              Em  C\nEnche este luga - ar\n              G   D/F#\nEnche este luga - ar\n             Em     C\nEnche minha vida, Senhor!",
     "letra": "Tu que estás assentado\nAcima dos querubins\nTu que estás entronizado\nEm meio aos serafins\nTu que és aclamado por anjos\nVem neste lugar!\n\nTu que estás assentado\nSobre um Trono de Glória\nTu que estás entronizado\nSobre os louvores do Teu povo\nTu que és aclamado por Tua Igreja\nVem neste lugar!\n\nVem neste lugar\nEnche este lugar\nEnche este lugar\nEnche minha vida, Senhor!",
-    "id": 609
+    "nome": "Tu Que Estás Assentado (Enche Este Lugar)"
   },
   {
+    "id": "610",
+    "cifra": "G     D/F#  Em\nTu sentaste à direita\n    C    Am\nDe Deus Pai\n      D  (B7)\nOh majestade\nEm  Em/D#  Em/D  Em/C#\nCoroado Senhor\n     C    Am        D\nÉs Fiel, Justo e Veraz\n       G\nÉs meu Amo\n D/F#     Em\nSim, meu Dono\n     C       D    G\nCom amor Te servirei",
     "nome": "Tu Sentaste (Coroado Senhor)",
     "letra": "Tu sentaste a direita\nDe Deus Pai\nOh majestade\n\nCoroado Senhor\nÉs Fiel, Justo e Veraz\nÉs meu Amo\nSim, meu Dono\nCom amor Te servirei",
-    "id": 610
+    "atualizado": {
+      "_seconds": 1798361919,
+      "_nanoseconds": 674000000
+    }
   },
   {
+    "atualizado": {
+      "_seconds": 1798352589,
+      "_nanoseconds": 943000000
+    },
     "nome": "Tu Vives entre os Querubins",
+    "id": "611",
     "letra": "Tu vives entre os querubins\nE nas alturas está o Teu Trono\nTeu Nome é Soberano\n\nFizeste a Tua tenda aqui\nE chamaste além do véu\nUm povo que escolheste para achegar-se a Ti\n\nTu queres que o Teu povo Te conheça, Senhor\nVem mover-Te com poder neste lugar\n\nFaz Tua vontade entre nós\nQueremos ouvir Tua voz\nLeva-nos até o Santo dos santos\nTeu povo vem Te louvar\nTeu Santo Nome adorar, para sempre\n\nAlém do véu Tu estás\nE maravilhas farás\nEnquanto entramos pelo Santo dos santos\nQuando Tua face eu vir\nDe novo vou te dizer, eu Te amo\nTe amo, oh Deus",
-    "id": 611
+    "cifra": "G                  D/F#        Em         Em/D         C\nTu vives entre os querubins e nas alturas está o Teu Trono\n    G/B     Am7  D/F#\nTeu Nome é Soberano\nG             D/F#            Em         Em/D\nFizeste a Tua tenda aqui e chamaste além do véu\n         C          G/B         Am7      D\nUm povo que escolheste para achegar-se a Ti\nC                   Em         Am       Em\nTu queres que o Teu povo Te conheça, Senhor\n       Am7          C           D/F#\nVem mover-Te com poder neste lugar\nG  Am G/B  C           D\nFaz Tua vontade entre nós\n           C        D\nQueremos ouvir Tua voz\n     Bm7        B7       Em    E/G#\nLeva-nos até o Santo dos santos\n         Am      Am/G\nTeu povo vem Te louvar\n     D/F#         D            C   G\nTeu Santo Nome adorar, para sempre\nG  Am G/B C       D\nAlém do véu Tu estás\n      C\nE maravilhas farás\n   D        Bm7         B7       Em    E/G#\nEnquanto entramos pelo Santo dos santos\n           Am7     Am/G\nQuando Tua face eu vir\n         D/F#         D       C\nDe novo vou te dizer, eu Te amo\n  Cm        G\nTe amo, oh Deus"
   },
   {
     "nome": "Tu és a minha Luz (Maranata)",
+    "tom": "",
+    "atualizado": {
+      "_seconds": 1798406389,
+      "_nanoseconds": 3000000
+    },
     "letra": "Tu és a minha luz, a minha salvação\nE a Ti me renderei\nSe ao Teu lado estou, seguro em Tuas mãos\nEu nada temerei\n\nSanto! Tu és Santo, oh Senhor\nDigno! Tu és Digno de louvor\n\nSó em Ti confiarei e nada temerei\nA quem recearei? Pois eu sei que vivo estás\nE breve voltarás, em glória surgirás\nDo céu pra nos buscar, aleluia!\n\nVem Jesus, vem Jesus\nMaranata, ora vem Senhor Jesus",
-    "id": 612
+    "id": "612",
+    "atualizadoPor": "Ym9lSuHlOvXjhChhzqWwB7TD6dJ3",
+    "cifra": "Dm                 A#\nTu és a minha luz, a minha salvação\n    F         C\nE a Ti me renderei\nDm                    A#\nSe ao Teu lado estou, seguro em Tuas mãos\n   F       C\nEu nada temerei\nA#  C  Dm         F         C\nSan-an-to! Tu és Santo, oh Senhor\nA#  C Dm         F        C           2x\nDi-i-gno! Tu és Digno de louvor\nA#              F           Dm\nSó em Ti confiarei e nada temerei\n             C                        A#\nA quem recearei? Pois eu sei que vivo estás\n             Dm                  F\nE breve voltarás, em glória surgirás\n                C           Dm\nDo céu pra nos buscar, aleluia!           Dm A# F C (2x)\n1º vez – retornar ao inicio\n2º vez - ponte:  F  A# F  C\n       F          A#\nVem Jesus, vem Jesus\n      F                     C\nMaranata, ora vem Senhor Jesus (8x)"
   },
   {
+    "atualizado": {
+      "_seconds": 1798352590,
+      "_nanoseconds": 83000000
+    },
+    "id": "613",
+    "cifra": "C        G/C              Bb/C\nTu és bem-vindo ao nosso meio\n        F/C           C   G/C Bb/C  F/C\nDeus Bendito, Eterno Pai\nAm7      F7M         G\nA Tua presença nos alegra\n       G#º      Am7    F7M G G#º (Am7  G/A Am7)\nTua bondade nos atrai\n    G/C    G   D/G   G    G/F   F\nTeus fi - lhos so - mos e teu povo\nG/C    G  D/G    G        G#  G#\nAqui reu – ni - dos, vem Senhor\nEb                     Bb\nDá-nos beber Teu vinho novo\n  F                       G  F/G G7\nRecebe em troca o nosso amor\nC         G/C             Bb/C\nTu és bem-vindo ao nosso meio\n        F/C        C    G/C Bb/C  F/C\nCristo, Filho de Davi\n Am7        F7M            G\nServir-Te sempre é nosso anseio\n    G#º      Am7    F7M G G#º (Am7  G/A Am7)\nDedicamo-nos a Ti\n    G/C    G   D/G   G      G/F   F\nTeus ser - vos so - mos, co-herdeiros\n    G/C   G    D/G  G        G#  G#\nTeus Man – da – men - tos nossa Luz\nEb                      Bb\nTu és Perfeito, és o Primeiro\nF                   G    G/A A7\nAmado Deus, Senhor Jesus\nD         A/D              C/D\nTu és bem-vindo ao nosso meio\n        G/D         D     A/D  C/D  G/D\nSanto Espírito de amor\nBm7        G7M        A7\nQue lanças fora todo medo\n      A#º        Bm7  G7M  A A#º (Bm7 A/B Bm7)\nVero Deus Consolador\n  D/A   A  E/A   A         A/G    G\nSela - dos fo - mos com Teu se - lo\n D/A     A  E/A A    A# A/C#\nGaran - tes nossa redenção\nF                       C\nVem nos encher de santo zelo\n  G                  A\nAquece a nossa comunhão\n   G/A   A     G/A    A   G/A     A  G/A A7\nConsolador, Senhor Jesus, eterno Pai\nD     C/D   Bb  C D\nAmém, Amém, A - mém!",
     "nome": "Tu És Bem vindo (Bem Vindo)",
-    "letra": "Tu és bem vindo ao nosso meio\nDeus Bendito, Eterno Pai\nA Tua presença nos alegra\nTua bondade nos atrai\n\nTeus filhos somos e teu povo\nAqui reunidos, vem Senhor\nDá-nos beber Teu vinho novo\nRecebe em troca o nosso amor\n\nTu és bem vindo ao nosso meio\nCristo, Filho de Davi\nServir-Te sempre é nosso anseio\nDedicamo-nos a Ti\n\nTeus servos somos, co-herdeiros\nTeus Mandamentos nossa Luz\nTu és Perfeito, és o Primeiro\nAmado Deus, Senhor Jesus\n\nTu és bem vindo ao nosso meio\nSanto Espírito de amor\nQue lanças fora todo medo\nVero Deus Consolador\n\nSelados fomos com Teu selo\nGarantes nossa redenção\nVem nos encher de santo zelo\nAquece a nossa comunhão\n\nConsolador, Senhor Jesus,\nEterno Pai\nAmém, Amém, Amém!",
-    "id": 613
+    "letra": "Tu és bem vindo ao nosso meio\nDeus Bendito, Eterno Pai\nA Tua presença nos alegra\nTua bondade nos atrai\n\nTeus filhos somos e teu povo\nAqui reunidos, vem Senhor\nDá-nos beber Teu vinho novo\nRecebe em troca o nosso amor\n\nTu és bem vindo ao nosso meio\nCristo, Filho de Davi\nServir-Te sempre é nosso anseio\nDedicamo-nos a Ti\n\nTeus servos somos, co-herdeiros\nTeus Mandamentos nossa Luz\nTu és Perfeito, és o Primeiro\nAmado Deus, Senhor Jesus\n\nTu és bem vindo ao nosso meio\nSanto Espírito de amor\nQue lanças fora todo medo\nVero Deus Consolador\n\nSelados fomos com Teu selo\nGarantes nossa redenção\nVem nos encher de santo zelo\nAquece a nossa comunhão\n\nConsolador, Senhor Jesus,\nEterno Pai\nAmém, Amém, Amém!"
   },
   {
+    "cifra": "C       F         G7         F  C\nTu és Fiel, Senhor meu Pai Celeste\nF        C          D7         G\nPleno poder aos Teus filhos darás\nG  Am G/B Am       C/E      F\nNunca mu-daste, Tu nunca faltaste\nF#º      C        G7        C\nTal como eras, Tu sempre serás\nG Am G/B   C           A7     Dm\nTu és Fi - el, Senhor! Tu és Fiel, Senhor!\nG         C       D7          G\nDia após dia com bênçãos sem fim\nG Am G/B  C         Gm       C  F\nTua  mer - cê me sustenta e me guarda\nF#º    C            G7      C\nTu és Fiel, Senhor, Fiel a mim\nC        F          G7      F  C\nFlores e frutos, montanha e mares\nF             C        D7        G\nSol, lua, estrelas no céu a brilhar\nG Am G/B    C       C/E         F\nTudo cri - aste, na terra e nos ares\nF#º      C         G7         C\nTodo universo vem, pois Te louvar\nC         F         G7       F  C\nPleno perdão Tu dás paz, segurança\nF      C          D7       G\nCada momento, me guias Senhor\nG Am  G/B C         C/E      F\nE no por-vir oh que doce esperança\nF#º      C          G7     C\nDesfrutarei do Teu rico favor",
+    "id": "614",
     "nome": "Tu és Fiel, Senhor",
-    "letra": "Tu és Fiel, Senhor\nMeu Pai Celeste\nPleno poder aos Teus filhos darás\nNunca mudaste, Tu nunca faltaste\nTal como eras, Tu sempre serás\n\nTu és Fiel, Senhor\nTu és Fiel, Senhor\nDia após dia com bênçãos sem fim\nTua mercê me sustenta e me guarda\nTu és Fiel, Senhor, Fiel a mim\n\nFlores e frutos\nMontanha e mares\nSol, lua, estrelas no céu a brilhar\nTudo criaste, na terra e nos ares\nTodo universo vem pois Te louvar\n\nPleno perdão Tu dás\nPaz, segurança\nCada momento, me guias Senhor\nE no porvir oh que doce esperança\nDesfrutarei do Teu rico favor",
-    "id": 614
+    "atualizado": {
+      "_seconds": 1798352591,
+      "_nanoseconds": 193000000
+    },
+    "letra": "Tu és Fiel, Senhor\nMeu Pai Celeste\nPleno poder aos Teus filhos darás\nNunca mudaste, Tu nunca faltaste\nTal como eras, Tu sempre serás\n\nTu és Fiel, Senhor\nTu és Fiel, Senhor\nDia após dia com bênçãos sem fim\nTua mercê me sustenta e me guarda\nTu és Fiel, Senhor, Fiel a mim\n\nFlores e frutos\nMontanha e mares\nSol, lua, estrelas no céu a brilhar\nTudo criaste, na terra e nos ares\nTodo universo vem pois Te louvar\n\nPleno perdão Tu dás\nPaz, segurança\nCada momento, me guias Senhor\nE no porvir oh que doce esperança\nDesfrutarei do Teu rico favor"
   },
   {
+    "atualizado": {
+      "_seconds": 1798352590,
+      "_nanoseconds": 224000000
+    },
+    "cifra": "A  A#º    Bm  E        D  A\nTu és formoso, Deus amoroso\nF#m       Bm    E                A7+\nEm Ti confio,       não temerei jamais\nA   A#º  Bm    C#7     F#m\nÉs meu refúgio e fortaleza\n    D#º    Bm   E         C#7\nÉs minha glória, minha vitória\nF#m        Bm     E            A   (D A)\nTu és meu Rei,       Tu és Senhor\nTu és Eterno, Deus sempiterno\nÉs meu tesouro, Rei de justiça e paz\nÉs meu Jesus e outro não há\nÉs minha glória, minha vitória\nTu és meu Rei, Tu és Jesus",
+    "id": "615",
     "nome": "Tu És Formoso",
-    "letra": "Tu és formoso, Deus amoroso\nEm Ti confio, não temerei jamais\n\nÉs meu refúgio e fortaleza\nÉs minha glória, minha vitória\nTu és meu Rei, Tu és Senhor\n\nTu és Eterno, Deus sempiterno\nÉs meu tesouro, Rei de justiça e paz\n\nÉs meu Jesus e outro não há\nÉs minha glória, minha vitória\nTu és meu Rei, Tu és Jesus",
-    "id": 615
+    "letra": "Tu és formoso, Deus amoroso\nEm Ti confio, não temerei jamais\n\nÉs meu refúgio e fortaleza\nÉs minha glória, minha vitória\nTu és meu Rei, Tu és Senhor\n\nTu és Eterno, Deus sempiterno\nÉs meu tesouro, Rei de justiça e paz\n\nÉs meu Jesus e outro não há\nÉs minha glória, minha vitória\nTu és meu Rei, Tu és Jesus"
   },
   {
     "nome": "Tu És Lindo E Indescritível",
+    "id": "616",
     "letra": "Tu és lindo e indescritível\nPalavras não podem expressar\nTuas obras são incompreensíveis\nOutro igual a Ti, Senhor, não há\n\nQuem poderá entender\nTua sabedoria?\nQuem poderá medir\nTeu profundo amor?\n\nTu és lindo e indescritível\nMajestade, Grande Rei e Senhor\n\nE eu maravilhado estou de Ti\nEu maravilhado estou de Ti\nSanto Deus\nA quem toda glória eu dou\nMaravilhado estou",
-    "id": 616
+    "cifra": "A          A4      A\nTu és lindo e indescritível\n   D                      A\nPalavras não podem expressar\n     A            A4        A\nTuas obras são incompreensíveis\n        Bm            D        E  (Fº)\nOutro igual a Ti, Senhor, não há\n     F#m        F#m/F    F#m/E F#m/Eb\nQuem poderá entender Tua sabedoria?\n         Bm    A/C# D\nQuem poderá     medir\n     Bm        E\nTeu profundo amor?\n       A         A4      A\nTu és lindo e indescritível\n     Bm            E        A  (E)\nMajestade, Grande Rei e Senhor\n       A     D      A\nE eu maravilhado estou de Ti\n     A    D       A\nEu maravilhado estou de Ti\n       C#7\nSanto Deus\n    C#7/4    F#m       D  (A/C#)\nA quem toda glória eu dou\n  Bm    E       A\nMaravilhado estou",
+    "atualizado": {
+      "_seconds": 1798352590,
+      "_nanoseconds": 363000000
+    }
   },
   {
+    "atualizado": {
+      "_seconds": 1798352590,
+      "_nanoseconds": 490000000
+    },
     "nome": "Tu És Meu Rei",
-    "letra": "Tu és meu Rei, eu Te amo\nTu és meu Rei, eu te adoro\nDiante de Ti estou\nE tudo o que sou\nEntrego a Ti meu Rei\nTudo o que já sonhei\nA Ti eu dou\nTu tens meu coração\n\nEu Te amo, amo, Jesus\nEu Te amo, amo\nJesus, meu Rei",
-    "id": 617
+    "cifra": "A                   E\nTu és meu Rei, eu Te amo\nD2         A           E\nTu és meu Rei, eu te adoro\nD2   E    F#m7\nDiante de Ti estou\n   D2\nE tudo o que sou\n    A      E    D2\nEntrego a Ti meu Rei\n         E    F#m7\nTudo o que já sonhei\n  D2\nA Ti eu dou\n    A        E   D2\nTu tens meu coração\n      A E  Bm7     F#m7     D  E\nEu Te amo,     a--mo,       Jesus\n      A E  Bm7   F#m7\nEu Te amo,   a--mo,\n D E        A\nJesus, meu Rei",
+    "id": "617",
+    "letra": "Tu és meu Rei, eu Te amo\nTu és meu Rei, eu te adoro\nDiante de Ti estou\nE tudo o que sou\nEntrego a Ti meu Rei\nTudo o que já sonhei\nA Ti eu dou\nTu tens meu coração\n\nEu Te amo, amo, Jesus\nEu Te amo, amo\nJesus, meu Rei"
   },
   {
-    "nome": "Tu És o Altíssimo",
     "letra": "Tu és o Altíssimo Rei\nO Verbo Vivo e Deus\nSenhor da terra e dos céus\nTu és Jesus\n\nE eu Te adorarei\nE eu Te adorarei\n\nTu és Deus Forte\nMeu Salvador\nPai da eternidade\nTu és Jesus\n\nTu és o rei da paz\nEmanuel\nConselheiro Maravilhoso\nTu és Jesus",
-    "id": 618
+    "atualizado": {
+      "_seconds": 1798352590,
+      "_nanoseconds": 904000000
+    },
+    "cifra": "(F) G     Em       Am\nTu és o Altíssimo Rei\nF        G      C7+\nO Verbo Vivo e Deus\nF   G        Em    Am\nSenhor da terra e dos céus\nF  G  F Em Dm C\nTu és Jesus\nDm            G\nE eu Te adorarei\nDm            G\nE eu Te adorarei\nTu és Deus Forte\nMeu Salvador\nPai da eternidade\nTu és Jesus\nTu és o Rei da paz\nEmanuel\nConselheiro Maravilhoso\nTu és Jesus",
+    "nome": "Tu És o Altíssimo",
+    "id": "618"
   },
   {
     "nome": "Tu És O Deus Que Nunca Muda (What Love Is This)",
+    "atualizado": {
+      "_seconds": 1798352590,
+      "_nanoseconds": 643000000
+    },
     "letra": "Tu és o Deus que nunca muda, és quem és\nOs medos meus se vão quando estou aos Teus pés\nTu és Fiel, mesmo se eu penso em desistir\nConfiarei, mesmo andando rumo à Cruz\n\nQue amor é assim?\nQue a própria vida dá por mim\nE abre o caminho pra eu ser Teu\nE digo, enfim, és tudo o que eu preciso aqui\nTudo és pra mim\n\nOlho pra Ti, as cicatrizes em Tuas mãos\nE aceito que não posso, mas podes por mim\nParado aqui aos pés da Cruz do meu Senhor\nMe lanço a Ti ao ver Teus braços de amor\n\nQue amor é assim?\nQue a própria vida dá por mim\nE abre o caminho pra eu ser Teu\nE digo, enfim, és tudo o que eu preciso aqui\nTudo és pra mim\n\nJesus\nEm Teu sofrer eu fui salvo\nMorreste ali pensando em mim",
-    "id": 619
+    "id": "619",
+    "cifra": "A              F#m\nTu és o Deus que nunca muda, és quem és\n          D      Bm           E        E/G#\nOs medos meus se vão quando estou aos Teus pés\n         A               F#m\nTu és Fiel, mesmo se eu penso em desistir\n       D    Bm        E         E/G#\nConfiarei, mesmo andando rumo à Cruz\n    A\nQue amor é assim?\n       F#m                 D\nQue a própria vida dá por mim\nBm           E               E/G#\nE abre o caminho pra eu ser Teu\n     A             F#m                  D\nE digo, enfim, és tudo o que eu preciso aqui\n  Bm         E\nTudo és pra mim\n      A             F#m\nOlho pra Ti, as cicatrizes em Tuas mãos\n          D      Bm         E         E/G#\nE aceito que não posso, mas podes por mim\n       A                F#m\nParado aqui aos pés da Cruz do meu Senhor\n(10-14-15-15)      (10-14-15-15-14-14-15-15)\n         D       Bm        E        E/G#\nMe lanço a Ti ao ver Teus braços de amor\n(19-17-15-15)\nA\nJesus\n E/G#   F#m           D\nEm Teu sofrer eu fui salvo\nBm         E            E/G#\nMorreste ali pensando em mim"
   },
   {
     "nome": "Tu És o Grande Eu Sou",
+    "atualizado": {
+      "_seconds": 1798352591,
+      "_nanoseconds": 47000000
+    },
     "letra": "Tu és o Grande Eu Sou\nTeu Nome é Santo\nPuro, Cordeiro de Deus\nTeu Nome é Santo\n\nÉs Poderoso Senhor\nTeu Nome é santo\nCristo, o Filho de Deus\nTeu Nome é Santo\n\nSó em Ti\nSeguro estou\nE perdoado sou\nEm Teu Nome\nSó em Ti\nTudo posso sofrer\nE permanecer\nEm Teu Nome",
-    "id": 620
+    "id": "620",
+    "cifra": "E        B         C#m7\nTu és o Grande Eu Sou\n     A\nTeu Nome é Santo\n E        B        C#m7\nPuro, Cordeiro de Deus\n     A         E B  C#m  A\nTeu Nome é Santo\nE      B       C#m7\nÉ Poderoso Senhor\n     A\nTeu Nome é santo\n  E        B        C#m7\nCristo, o Filho de Deus\n     A          E\nTeu Nome é Santo\n       E/G#  A      B\nSó em ti, Seguro estou\n   E/G#     A  F#m7\nE perdoado sou\n        E/B B\nEm Teu Nome\n       E/G#     A        B\nSó em Ti, Tudo posso sofrer\n   E/G#   A  F#m7\nE permanecer\n        E/B  B\nEm Teu Nome"
   },
   {
+    "cifra": "Am       Dm\nTu és o meu refúgio\nG           C            F\nA fortaleza em que meu coração\nDm\nEncontra paz\n           E\nE mesmo na provação\n            Am\nEu confio em Ti\nDm           G\nEu confio em Ti\nC               F        Dm\nMesmo fraco há força em mim\n         E\nNo poder do meu Deus\nÉs meu lugar secreto\nOnde meu coração pra sempre\nÉ liberto\nDo medo da provação\nEu confio em Ti\nEu confio em Ti\nSei que aqui comigo estás\nSó em Ti tenho paz",
+    "id": "621",
+    "atualizado": {
+      "_seconds": 1798352591,
+      "_nanoseconds": 513000000
+    },
     "nome": "Tu és o meu Refúgio",
-    "letra": "Tu és o meu refúgio\nA fortaleza em que meu coração\nEncontra paz\nE mesmo na provação\nEu confio em Ti\nEu confio em Ti\nMesmo fraco há força em mim\nNo poder do meu Deus\n\nÉs meu lugar secreto\nOnde meu coração pra sempre\nÉ liberto\nDo medo da provação\nEu confio em Ti\nEu confio em Ti\nSei que aqui comigo estás\nSó em Ti tenho paz",
-    "id": 621
-  },
-  {
-    "nome": "Tu És O Meu Refúgio",
-    "letra": "Tu és o meu refúgio\nA fortaleza em que meu coração\nEncontra paz\nE mesmo na provação\n\nEu confio em Ti\nEu confio em Ti\nMesmo fraco há força em mim\nNo poder do meu Deus\n\nÉs meu lugar secreto\nOnde meu coração pra sempre\nÉ liberto\nDo medo da provação\n\nEu confio em Ti\nEu confio em Ti\nSei que aqui comigo estás\nSó em Ti tenho paz",
-    "id": 622
+    "letra": "Tu és o meu refúgio\nA fortaleza em que meu coração\nEncontra paz\nE mesmo na provação\nEu confio em Ti\nEu confio em Ti\nMesmo fraco há força em mim\nNo poder do meu Deus\n\nÉs meu lugar secreto\nOnde meu coração pra sempre\nÉ liberto\nDo medo da provação\nEu confio em Ti\nEu confio em Ti\nSei que aqui comigo estás\nSó em Ti tenho paz"
   },
   {
     "nome": "Tu És Quem Faz Forte (You Are My All In All)",
     "letra": "Tu és quem faz forte ao cansado\nÉs meu tesouro, meu achado\nTu és meu tudo aqui\n\nÉs tão precioso para mim\nSomente um tolo deixa a Ti\nTu és meu tudo aqui\n\nJesus, Cordeiro, digno de louvor\nJesus, Cordeiro, digno de louvor\n\nLevou meus erros, minha cruz\nRessuscitou, glória a Jesus\nTu és meu tudo aqui\n\nSe eu tropeço me seguras\nQuando estou seco és minha cura\nTu és meu tudo aqui\n\nJesus, Cordeiro, digno de louvor\nJesus, Cordeiro, digno de louvor",
-    "id": 623
+    "cifra": "G      D                 Em\nTu és quem faz forte ao cansado\n     Bm               C\nÉs meu Tesouro, meu Achado\n      D9 D G  D\nTu és meu tudo aqui\nEm     D            Em\nÉs tão Precioso para mim\n           Bm           C\nSomente um tolo deixa a Ti\n      D9  D G  D\nTu és meu tudo aqui\nG   D  Em    G   C      G    B D\nJesus, Cordeiro, Digno de louvor\nG  D   Em   G    C      D     G\nJesus, Cordeiro, Digno de louvor\nLevou meus erros, minha cruz\nRessuscitou, glória a Jesus\nTu és meu tudo aqui\nSe eu tropeço me seguras\nQuando estou seco és minha cura\nTu és meu tudo aqui",
+    "atualizado": {
+      "_seconds": 1798361918,
+      "_nanoseconds": 533000000
+    },
+    "id": "623"
   },
   {
+    "atualizado": {
+      "_seconds": 1798352590,
+      "_nanoseconds": 765000000
+    },
     "nome": "Tu És Soberano",
-    "letra": "Tu és soberano\nSobre a terra, sobre o céu\nTu é Senhor, absoluto\nTudo que existe e acontece\nTu sabes muito bem\nTu és tremendo\n\nE apesar dessa glória que tens\nTu Te importas comigo também\nE esse amor tão grande\nEleva-me, amarra-me a Ti\nTu és tremendo",
-    "id": 624
+    "id": "624",
+    "cifra": "D         A/C#\nTu és soberano\n         Bm    D\nSobre a terra, sobre o céu\n     G       A     D     (A)\nTu é Senhor, absoluto\nD          A/C#       Bm\nTudo que existe e acontece\n    D           G\nTu sabes muito bem\nA         D\nTu és tremendo\nEm        G      D\nE apesar dessa glória que tens\nEm         G      D\nTu Te importas comigo também\n  Bm            F#m\nE esse amor tão grande\n G          Em        A\nEleva-me, amarra-me a Ti\nA         D\nTu és tremendo",
+    "letra": "Tu és soberano\nSobre a terra, sobre o céu\nTu é Senhor, absoluto\nTudo que existe e acontece\nTu sabes muito bem\nTu és tremendo\n\nE apesar dessa glória que tens\nTu Te importas comigo também\nE esse amor tão grande\nEleva-me, amarra-me a Ti\nTu és tremendo"
   },
   {
+    "cifra": "G     Bm7            A\nTu és tudo o que eu preciso\nG        Bm7          A\nMeu ar, minha vida e força és\nG        Bm7           A\nEm Teus braços eu me entrego\n      G      Bm7      A\nEis-me aqui, eis-me aqui!\nG       Bm7      A\nPai, eu amo Tua presença\nG     Bm7         A\nTua alegria é força em mim\nG       Bm7      A\nEstou seguro em Tuas mãos\n       G       Bm7      A\nConfio em Ti, confio em Ti\n             G              Em\nLeva-me mais fundo, traz-me mais pra junto\n           Bm7           F#m7\nOnde eu Te encontro no Lugar mais Santo\n                G\nAos Teus pés me rendo\n            Em7    Bm7   A\nTraz a Tua Glória sobre nós\n               G\nTudo o que eu mais quero é Te ver\n              Em\nExaltado em Glória e Poder\n        Bm7\nLouvar Tua Majestade real\n         F#m7\nOuvir a Tua voz celestial\nPara Terminar (G Em Bm7 F#m7)\nTudo que eu mais quero\nÉs tudo que eu mais quero\nTudo que eu mais quero\nÉs tudo que eu mais quero\n              Bm\nÉs tudo para mim",
+    "atualizado": {
+      "_seconds": 1798352591,
+      "_nanoseconds": 653000000
+    },
     "nome": "Tu és tudo o que eu preciso (Lugar Mais Santo)",
     "letra": "Tu és tudo o que eu preciso\nMeu ar, minha vida e força és\nEm Teus braços eu me entrego\nEis-me aqui, eis-me aqui!\n\nPai, eu amo Tua presença\nTua alegria é força em mim\nEstou seguro em Tuas mãos\nConfio em Ti, confio em Ti\n\nLeva-me mais fundo, traz-me mais pra junto\nOnde eu Te encontro no Lugar mais Santo\nAos Teus pés me rendo\nTraz a Tua Glória sobre nós\n\nTudo o que eu mais quero é Te ver\nExaltado em Glória e Poder\nLouvar Tua Majestade real\nOuvir a Tua voz celestial\n\nTudo que eu mais quero\nÉs tudo que eu mais quero\nTudo que eu mais quero\nÉs tudo que eu mais quero\n\nÉs tudo para mim",
-    "id": 625
+    "id": "625"
   },
   {
+    "id": "626",
+    "atualizado": {
+      "_seconds": 1798352591,
+      "_nanoseconds": 855000000
+    },
+    "cifra": "D       Dmaj7     G  Bm     D/F#        G\nTua glória sobre nós, como outros dias fez\nBm      D/F#   G      Em        G       D\nNo meio do louvor Tua glória então brilhou\nD      Dmaj7 G     Bm    D/F#     G\nE como um sinal do nosso amor por Ti\nBm      D/F#  G Em            G    D\nPedimos numa voz Tua glória sobre nós\n      D          D/F#\nTu és bom, Tu és bom\n     G\nTeu amor dura\n      D          D/F#\nTu és bom, Tu és bom\n     G\nTeu amor dura\n      Bm         D/F#\nTu és bom, Tu és bom\n     G         A      D\nTeu amor dura pra sempre!\nD          Dmaj7   G\nCantando a uma só voz\nD/F#           G\nRendendo gratidão\nBm       D/F#    G\nCom cordas e metais\nEm          G     D\nTua glória vem a nós\nD            G\nCom Tua Presença aqui\nD/F#       G\nEnchendo este lugar\nBm         D/F#     G\nNos prostramos ao chão\nEm             G    D\nTua glória é sobre nós\nD      Dmaj7   G\nUm sacrifício só\nD/F#           G\nTeu fogo satisfaz\nBm      D/F#     G\nJesus, Verbo de Deus\nEm       G        D\nJesus, Glória do Pai",
     "nome": "Tua Glória Sobre Nós",
-    "letra": "Tua glória sobre nós, como outros dias fez\nNo meio do louvor Tua glória então brilhou\nE como um sinal do nosso amor por Ti\nPedimos numa voz Tua glória sobre nós\n\nTu és bom, Tu és bom\nTeu amor dura\nTu és bom, Tu és bom\nTeu amor dura\nTu és bom, Tu és bom\nTeu amor dura pra sempre!\n\nCantando a uma só voz\nRendendo gratidão\nCom cordas e metais\nTua glória vem a nós\nCom Tua Presença aqui\nEnchendo este lugar\nNos prostramos ao chão\nTua glória é sobre nós\n\nUm sacrifício só\nTeu fogo satisfaz\nJesus, Verbo de Deus\nJesus, Glória do Pai",
-    "id": 626
+    "letra": "Tua glória sobre nós, como outros dias fez\nNo meio do louvor Tua glória então brilhou\nE como um sinal do nosso amor por Ti\nPedimos numa voz Tua glória sobre nós\n\nTu és bom, Tu és bom\nTeu amor dura\nTu és bom, Tu és bom\nTeu amor dura\nTu és bom, Tu és bom\nTeu amor dura pra sempre!\n\nCantando a uma só voz\nRendendo gratidão\nCom cordas e metais\nTua glória vem a nós\nCom Tua Presença aqui\nEnchendo este lugar\nNos prostramos ao chão\nTua glória é sobre nós\n\nUm sacrifício só\nTeu fogo satisfaz\nJesus, Verbo de Deus\nJesus, Glória do Pai"
   },
   {
+    "atualizado": {
+      "_seconds": 1798352592,
+      "_nanoseconds": 9000000
+    },
     "nome": "Tua Presença é Real",
+    "id": "627",
     "letra": "Tua Presença é real\nAqui neste lugar\n\nEntão adorarei\nEntão eu louvarei\nEntão me renderei\nTotalmente a Ti\n\nJunto com os querubins cantando, Santo\nJunto com os serafins louvando, Santo\nJunto com a Tua igreja adorando, Santo\nSanto é o Senhor",
-    "id": 627
+    "cifra": "E                A\nTua Presença é real\nB             E   E4\nAqui neste lugar\n            A\nEntão adorarei\nB             E   E4\nEntão eu louvarei\n               A\nEntão me renderei\nB            E   E4\nTotalmente a Ti\n                          A         B\nJunto com os querubins cantando, Santo\n                          E\nJunto com os serafins louvando, Santo\n                   A          B\nJunto com a Tua igreja adorando\n                     E   E4\nSanto, Santo é o Senhor"
   },
   {
-    "nome": "Tua Senhor é a Grandeza (I Crônicas 29:11-13)",
     "letra": "Tua Senhor é a grandeza e o poder\nA honra, a vitória e a majestade\nPorque Teu é tudo quanto há nos céus e na terra\nTeu Senhor é o reino, e Tu te exaltaste\nPor Chefe sobre todos\n\nRiquezas e glória vem de Ti\nTu dominas sobre tudo\nNa Tua mão há força e poder\nContigo está o engrandecer e a tudo dar força\n\nAgora, pois, oh nosso Deus\nGraças te damos e louvamos o Teu glorioso Nome\nGraças te damos e louvamos o Teu glorioso Nome",
-    "id": 628
+    "id": "628",
+    "nome": "Tua Senhor é a Grandeza (I Crônicas 29:11-13)"
   },
   {
-    "nome": "Tua Senhor é a Honra",
+    "cifra": "Em       (D)\nTua Senhor é a honra\n     C                          G         A\nA grandeza e a majestade e o louvor (oh, oh, oh)\n      D           B7   (B7/4 B7)\nE a glória e o poder  (2x)\n Em        D/F#\nSempre Te daremos\n    G       A           G  A D\nTudo o que temos pra Te adorar\nD              D/F#     G         A\nDiante de Tuas obras, queremos proclamar\nD                D/F#          G             A\nQue não há outro Deus nos céus na terra e no mar\nD              D/F#      G          A\nTu reinas para sempre e nada impedirá\nD               D/F#       G            A     B7\nQue todos os povos e nações venham Te adorar.",
     "letra": "Tua Senhor é a honra, a grandeza e a majestade\nE o louvor, e a glória e o poder\nTua Senhor é a honra, a grandeza e a majestade\nE o louvor, e a glória e o poder\nSempre Te daremos tudo o que temos\nPra Te adorar\n\nDiante das Tuas obras queremos proclamar\nQue não há outro Deus nos céus\nNa terra e no mar\nTu reinas para sempre e nada impedirá\nQue todos os povos e nações\nVenham Te adorar",
-    "id": 629
+    "nome": "Tua Senhor é a Honra",
+    "id": "629",
+    "atualizado": {
+      "_seconds": 1798352592,
+      "_nanoseconds": 151000000
+    }
   },
   {
-    "nome": "Tua Voz me Chama Sobre as Águas (Oceans)",
     "letra": "Tua voz me chama sobre as águas\nOnde meus pés podem falhar\nE ali te encontro num mistério\nFirme na fé\nEm meio ao mar\n\nE ao Teu Nome clamarei\nE além das ondas olharei\nSe o mar crescer\nNo Teu abraço descansarei\nPois eu sou Teu, Tu és meu Deus\n\nTua graça é maior que as águas\nTua forte mão me guiará\nSe o medo faz meus pés falharem\nDeus não falhou, Deus jamais falhará\n\nE ao Teu Nome clamarei\nE além das ondas olharei\nSe o mar crescer\nNo Teu abraço descansarei\nPois eu sou Teu, Tu és meu Deus\n\nSanto Espírito me guie em cada estrada\nQuero andar por sobre as águas\nOu por onde quer que chames\nLeva-me mais fundo nos teus oceanos\nPra minha fé crescer com os anos\nNa presença do Senhor\n\nSanto Espírito me guie em cada estrada\nQuero andar por sobre as águas\nOu por onde quer que chames\nLeva-me mais fundo do que eu já estive\nE a minha fé será mais firme\nNa presença do Senhor\n\nE ao Teu Nome clamarei\nE além das ondas olharei\nSe o mar crescer\nNo Teu abraço descansarei\nPois eu sou Teu, Tu és meu Deus",
-    "id": 630
+    "id": "630",
+    "atualizado": {
+      "_seconds": 1798352592,
+      "_nanoseconds": 277000000
+    },
+    "nome": "Tua Voz me Chama Sobre as Águas (Oceans)",
+    "cifra": "Intro. Bm7  A/C# D  A  G\nBm7               A/C#      D\nTua voz me chama sobre as águas\n           A         G\nOnde meus pés podem falhar\nBm7               A/C#      D\nE ali te encontro num mistério\n    A            G\nFirme na fé em meio ao mar\nG             D     A     G\nE ao Teu Nome clamarei\n             D        A\nE além das ondas olharei\n              G\nSe o mar crescer\n              D        A\nNo Teu abraço descansarei\n             G    A         Bm7 A/C# D  A G\nPois eu sou Teu, Tu és meu Deus\nBm7               A/C#   D\nTua graça é maior que as águas\n           A          G\nTua forte mão me guiará\nBm7              A/C#     D\nSe o medo faz meus pés falharem\n             A               G\nDeus não falhou, Deus jamais falhará\nPonte: Bm7  A/C# D  A  G (2x) Bm G D A (2x)\nBm                  G\nSanto Espírito me guie em cada estrada\n             D\nQuero andar por sobre as águas\n              A\nOu por onde quer que chames\nBm                      G\nLeva-me mais fundo nos teus oceanos (2º vez - ...do que eu já estive)\n           D\nPra minha fé crescer com os anos (2º vez-...E a minha fé será mais firme)\n     A             Bm\nNa presença do Senhor  (Bm7  A/C# D  A  G - E ao Teu Nome clamarei...)\nFinal:\n             G    A         D\nPois eu sou Teu, Tu és meu Deus"
   },
   {
-    "nome": "Tua é a Glória e o Poder",
+    "cifra": "Voz Feminina: E\nVoz Masculina: F\nE9       C#m7         A7+\nTua é a glória e o poder\n          A/B     B\nTu és pra sempre Rei\nE9           C#m7\nHonra e majestade estão\n  A7+         B    (C°)\nDiante do Senhor\n     C#m7         C#m/C\nNão existe nenhum deus que seja\nC#m/B                   F#/A# (ou A#°)\nDigno como Tu\n      A         E/G#\nNada vai me separar de Ti\n   F#m          A/B         B\nTu és a própria vi - da em mim\nE9\nPra sempre oh Deus vou Te louvar\nC#m7\nPra sempre oh Deus vou Te buscar\n        A            E/G#\nÉs a razão da minha vi – da\nF#m7            A/B\nVivo para Te exaltar (2°Vez: Vivo pra Te adorar)",
     "letra": "Tua é a glória e o poder\nTu és pra sempre Rei\nHonra e majestade estão\nDiante do Senhor\n\nNão existe nenhum deus que seja\nDigno como Tu\nNada vai me separar de Ti\nTu és a própria vida em mim\n\nPra sempre oh Deus vou Te louvar\nPra sempre oh Deus vou Te buscar\nÉs a razão da minha vida\nVivo para Te exaltar\n\nPra sempre oh Deus vou Te louvar\nPra sempre oh Deus vou Te buscar\nÉs a razão da minha vida\nVivo pra Te adorar",
-    "id": 631
+    "atualizado": {
+      "_seconds": 1798352592,
+      "_nanoseconds": 417000000
+    },
+    "id": "631",
+    "nome": "Tua é a Glória e o Poder"
   },
   {
-    "nome": "Tua é a Glória e o Poder",
-    "letra": "Tua é a Glória e o Poder\nTu és pra sempre Rei\nHonra e majestade estão\nDiante do Senhor\n\nNão existe nenhum Deus que seja\nDigno como Tu\nNada vai me separar de Ti\nTu és a própria vida em mim\n\nPra sempre oh Deus vou Te louvar\nPra sempre oh Deus vou Te buscar\nÉs a razão da minha vida\nVivo pra Te exaltar\n\nPra sempre oh Deus vou Te louvar\nPra sempre oh Deus vou Te buscar\nÉs a razão da minha vida\nVivo pra Te Adorar",
-    "id": 632
-  },
-  {
-    "nome": "Tudo o Que Tem Fôlego",
+    "id": "633",
+    "atualizado": {
+      "_seconds": 1798361917,
+      "_nanoseconds": 957000000
+    },
+    "cifra": "E         B/D#\nSeja de dia, seja de noite\nC#m                A\nNas vigílias, nas manhãs\n E        B/D#\nNa alegria, na tristeza\nC#m                  A\nSempre Te louvarei, Senhor\nSeja nos céus, seja na terra\nSeja jovem ou ancião\nSejam os anjos, sejam os homens\nTodos de todas as nações\nSejam os bosques, monstros marinhos\nO fogo, a neve e o vapor\nOs reis da terra e os juizes\nTodos trarão o Teu louvor\n F#m               G#m\nPois digno és por Teu poder\n F#m               G#m\nForça, glória e majestade\n F#m        G#m             B7\nNunca cessarei de Te louvar\n E\nTudo o que tem\nB/D#\nTudo o que tem\nC#m             A\nTudo o que tem fôlego\n1ª E\n       2ª F#m\nLouve ao Senhor",
     "letra": "Tudo o que tem\nTudo o que tem\nTudo o que tem fôlego\nLouve ao Senhor\n\nSeja de dia, seja de noite\nNas vigílias, nas manhãs\nNa alegria, na tristeza\nSempre Te louvarei, Senhor\n\nPois digno és por Teu poder\nForça, glória e majestade\nNunca cessarei de Te louvar\n\nTudo o que tem\nTudo o que tem\nTudo o que tem fôlego\nLouve ao Senhor\n\nSeja nos céus, seja na terra\nSeja jovem ou ancião\nSejam os anjos, sejam os homens\nTodos de todas as nações\n\nPois digno és por Teu poder\nForça, glória e majestade\nNunca cessarei de Te louvar\n\nTudo o que tem\nTudo o que tem\nTudo o que tem fôlego\nLouve ao Senhor\n\nSejam os bosques, monstros marinhos\nO fogo, a neve e o vapor\nOs reis da terra e os juizes\nTodos trarão o Teu louvor\n\nPois digno és por Teu poder\nForça, glória e majestade\nNunca cessarei de Te louvar\n\nTudo o que tem\nTudo o que tem\nTudo o que tem fôlego\nLouve ao Senhor",
-    "id": 633
+    "nome": "Tudo o Que Tem Fôlego"
   },
   {
-    "nome": "Tudo que Jesus Conquistou",
+    "cifra": "D                    A/C#\nTudo que Jesus conquistou na cruz\n     G           Bm         A\nÉ direito nosso, é nossa herança\nD                    A/C#\nTodas as bênçãos de Deus pra nós\n   G      Bm        A\nTomamos posse, é nossa herança\nBm                   F#m\nToda a vida, todo poder\nG                       A   A#°\nTudo que Deus tem para dar\n  Bm                       F#m\nAbrimos nossas vidas pra receber\nG                A\nE nada mais nos resistirá\nD                  F#m\nMaior é o que está em nós\n   G          A\nDo que o que está no mundo",
+    "atualizado": {
+      "_seconds": 1798352592,
+      "_nanoseconds": 570000000
+    },
     "letra": "Tudo que Jesus conquistou na cruz\nÉ direito nosso, é nossa herança\nTodas as bênçãos de Deus pra nós\nTomamos posse, é nossa herança\n\nToda a vida, todo poder\nTudo que Deus tem para dar\nAbrimos nossas vidas pra receber\nE nada mais nos resistirá\n\nMaior é o que está em nós\nDo que o que está no mundo",
-    "id": 634
+    "nome": "Tudo que Jesus Conquistou",
+    "id": "634"
   },
   {
-    "nome": "Tudo, oh Cristo (Tudo Entregarei)",
     "letra": "Tudo, oh Cristo, a Ti entrego\nTudo, sim, por Ti darei\nResoluto, mas submisso\nSempre, sempre, seguirei\n\nTudo entregarei\nTudo entregarei\nSim, por Ti, Jesus Bendito\nTudo deixarei\n\nTudo, oh Cristo, a Ti entrego\nCorpo e alma, eis aqui\nEste mundo mau renego\nOh Jesus, me aceita a mim\n\nTudo, oh Cristo, a Ti entrego\nQuero ser somente Teu!\nTão submisso à Tua vontade\nComo os anjos lá no céu\n\nTudo, oh Cristo, a Ti entrego\nOh, eu sinto Teu amor\nTransformar a minha vida\nE meu coração, Senhor\n\nTudo, oh Cristo, a Ti entrego\nOh, que gozo, meu Senhor\nPaz perfeita, paz completa\nGlória, glória ao Salvador!",
-    "id": 635
+    "nome": "Tudo, oh Cristo (Tudo Entregarei)",
+    "cifra": "C                G\nTudo, oh Cristo, a Ti entrego\n   Am          D     C\nTudo, sim, por Ti darei\n   C              G\nResoluto, mas submisso\n  Am         D      C\nSempre, sempre, seguirei\n  C         G\nTudo entregarei\n   Am         C\nTudo entregarei\n  C             D\nSim, por Ti, Jesus Bendito\n   G       C\nTudo deixarei\nTudo, oh Cristo, a Ti entrego\nCorpo e alma, eis aqui\nEste mundo mau renego\nOh Jesus, me aceita a mim\nTudo, oh Cristo, a Ti entrego\nQuero ser somente Teu!\nTão submisso à Tua vontade\nComo os anjos lá no céu\nTudo, oh Cristo, a Ti entrego\nOh, eu sinto Teu amor\nTransformar a minha vida\nE meu coração, Senhor\nTudo, oh Cristo, a Ti entrego\nOh, que gozo, meu Senhor\nPaz perfeita, paz completa\nGlória, glória ao Salvador!",
+    "atualizado": {
+      "_seconds": 1798352592,
+      "_nanoseconds": 696000000
+    },
+    "id": "635"
   },
   {
-    "nome": "Todos nós necessitamos",
-    "letra": "Todos nós necessitamos\nDe um amor que nunca falhe\nDa graça que Deus dá\nTodos nós necessitamos\nDe perdão e esperança\nDo Deus que quer salvar\n\nCristo move as montanhas\nE tem poder pra salvar\nTem poder pra salvar\nEterno, Autor da salvação\nJesus a morte venceu\nSim, a morte venceu\n\nTu me aceitas como sou\nCom falhas, medos e temores\nE enches meu viver\nA minha vida Te entrego\nIrei seguindo os Teus passos\nA ti me rendo\n\nDeixa o mundo ver brilhar a luz\npara a glória do Senhor Jesus\n",
-    "id": "663"
+    "id": "663",
+    "nome": "Todos Nós Necessitamos (Cristo Move as Montanhas)",
+    "letra": "Todos nós necessitamos\nDe um amor que nunca falhe\nDa graça que Deus dá\nTodos nós necessitamos\nDe perdão e esperança\nDo Deus que quer salvar\n\nCristo move as montanhas\nE tem poder pra salvar\nTem poder pra salvar\nEterno, Autor da salvação\nJesus a morte venceu\nSim, a morte venceu\n\nTu me aceitas como sou\nCom falhas, medos e temores\nE enches meu viver\nA minha vida Te entrego\nIrei seguindo os Teus passos\nA ti me rendo\n\nDeixa o mundo ver brilhar a luz\npara a glória do Senhor Jesus\n"
   }
 ]
