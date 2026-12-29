@@ -1,14 +1,14 @@
 <app-header></app-header>
 
 <div class="main-content">
+  <p class="aviso-local">
+    <img src="assets/aviso.svg" alt="Informação">
+    Atenção: o que você mudar aqui fica só neste computador.
+  </p>
   <div class="search-add-section">
     <div class="search-container">
-    <input
-      type="text"
-      placeholder="Pesquise o nome da música..."
-      [(ngModel)]="searchTerm"
-      (input)="filtrarMusicas()"
-    />
+      <input type="text" placeholder="Pesquise o nome da música..." [(ngModel)]="searchTerm"
+        (input)="filtrarMusicas()" />
     </div>
     <button class="addSongIcon" [routerLink]="['/adicionar-musica']"></button>
   </div>

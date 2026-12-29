@@ -5,8 +5,15 @@
 pre {
   white-space: pre-wrap;
   font-family: 'Segoe UI', sans-serif;
-  font-size: x-large;
+  font-size: var(--letra-font-size, 2rem);
   font-weight: bold;
+}
+
+h1 {
+  font-size: var(--titulo-font-size, 4.5ch);
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-decoration: underline;
 }
 
 .buttons {

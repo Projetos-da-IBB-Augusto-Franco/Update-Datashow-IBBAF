@@ -2,106 +2,191 @@
   {
     "nome": "Ma tovu",
     "letra": "Ma tovu ochalecha Iacov\nMishkenotecha Israel\nMa tovu ochalecha Iacov\nMishkenotecha Israel\nVeni ve ochesdecha\nVeni lo techa\nEshcahavé ehechad\n\nCodshecha Elihatecha\n\nQuão agradáveis são suas tendas\nOh Jacó, teus tabernáculos, Israel\nPor Tua misericórdia\nEntrarei em Tua casa\nMe prostrarei, lá temerei\nTua Santidade, Senhor",
-    "id": 301
+    "id": "301"
   },
   {
-    "nome": "Magnífico",
+    "id": "302",
     "letra": "Magnífico és Tu\nMaravilhoso és (2x)\n\nToda a Terra será cheia\nDe Tua glória, oh Senhor\nQuão grandes são os Teus sinais\nQuão poderosos são\nDe geração, em geração\nDominarás\n\nQuão grande és Tu (4x)\n\nSantificado seja\nTeu nome, oh Senhor (2x)\n\nTua vontade seja feita\nAqui na Terra qual no céu\nO nosso pão de cada dia\nDá-nos, Senhor\nPerdoa as nossas dívidas\nE livra-nos do mal\n\nSanto és Tu (4x)",
-    "id": 302
+    "nome": "Magnífico"
   },
   {
-    "nome": "Maior que Reinos (Maior que Tudo)",
+    "id": "303",
+    "cifra": "A             D   E            A\nMaior que reinos, maior que reis\n           D       E           A\nMaior que toda a natureza e criação\n  E/G#      F#m       F#m/E          D   A/C#\nMaior que os homens com todo o seu saber\n    Bm          Bm/A         E/G#\nTu eras antes do universo ser\n          D         E         A\nMaior que as nações em seu poder\n             D         E            A\nMaior que as maravilhas que o mundo vê\nE/G#       F#m       F#m/E        D   A/C#\nMaior que ouro ou riquezas como for\nBm          Bm/A        C#7/G#\nNada se compara ao Teu valor\nA         D        E/G#        A\nCrucificado, por mim se entregou\n           D           E/G#       A\nFoi rejeitado, mas não me abandonou\nE/G#    F#m  F#m/E            D   A/C#\nComo a rosa esmagada sobre o chão\n      Bm7 A/C#    D    E         A\nJesus tomou o meu cair e me levantou",
     "letra": "Maior que reinos, maior que reis\nMaior que toda a natureza e criação\nMaior que os homens com todo o seu saber\nTu eras antes do universo ser\n\nMaior que as nações em seu poder\nMaior que as maravilhas que o mundo vê\nMaior que ouro ou riquezas como for\nNada se compara ao Teu valor\n\nCrucificado, por mim se entregou\nFoi rejeitado, mas não me abandonou\nComo a rosa esmagada sobre o chão\nJesus tomou o meu cair e me levantou",
-    "id": 303
+    "nome": "Maior que Reinos (Maior que Tudo)",
+    "atualizado": {
+      "_seconds": 1798352559,
+      "_nanoseconds": 709000000
+    }
   },
   {
+    "atualizado": {
+      "_seconds": 1798352559,
+      "_nanoseconds": 865000000
+    },
+    "id": "304",
     "nome": "Mais de Ti",
-    "letra": "Mais de Ti\nMais de Ti\nEu quero mais de Ti\n\nMais do Teu amor\nMais do Teu favor\nMais da Tua graça\nEu quero mais de Ti",
-    "id": 304
+    "cifra": "C\nMais de Ti\n Am\nMais de Ti\n    F     Em     G\nEu quero mais de Ti\n         F  G Am\nMais do Teu amor\n         F  G  Am\nMais do Teu favor\n        F G Em  Am\nMais da Tua graça\n    Dm7   G      C\nEu quero mais de Ti",
+    "letra": "Mais de Ti\nMais de Ti\nEu quero mais de Ti\n\nMais do Teu amor\nMais do Teu favor\nMais da Tua graça\nEu quero mais de Ti"
   },
   {
+    "id": "305",
     "nome": "Mais de Ti (Que Ele cresça)",
+    "atualizado": {
+      "_seconds": 1798352560,
+      "_nanoseconds": 15000000
+    },
     "letra": "Mais de Ti\nMais de Ti\nE menos de mim\nE menos de mim\nE menos de mim\nE menos de mim\n\nQue Ele cresça\nE eu diminua\nQue Ele apareça\nE eu me esconda\nÀ sombra da Cruz\nA prova do amor\nE de Sua humildade\nServo de todos, mas Senhor",
-    "id": 305
+    "cifra": "C C4    F\nMais de Ti\nC C4    F\nMais de Ti\n         Am   G\nE menos de mim\n         F    F\nE menos de mim\n         Am   G\nE menos de mim\n         F\nE menos de mim\n        Dm\nQue Ele cresça\n       F\nE eu diminua\n        Am\nQue Ele apareça\n         G\nE eu me esconda\n      Dm\nÀ sombra da Cruz\n         F\nA prova do amor\n          Am\nE de Sua humildade\n          G\nServo de todos, mas Senhor"
   },
   {
+    "atualizado": {
+      "_seconds": 1798361899,
+      "_nanoseconds": 451000000
+    },
     "nome": "Mais Perto Quero Estar",
-    "letra": "Mais perto quero estar\nMeu Deus de Ti\nAinda que seja a dor que me una a Ti\n\nEu sempre hei de rogar: Mais perto quero estar\nMais perto quero estar\nMeu Deus de Ti\n\nMinha alma cantará a Ti Senhor\nCheia de gratidão por Teu amor\n\nNas trevas vou cantar: “Mais perto quero estar”\nMais perto quero estar\nMeu Deus de Ti\n\nE quando Cristo enfim me vier chamar\nNos céus com Serafins irei morar\n\nEntão me alegrarei perto de Ti meu Rei\nPerto de Ti meu Rei, meu Deus de Ti\n\nJunto a Ti, junto a Ti\nJunto a Ti, junto a Ti\nQuero andar Contigo sempre\nNa jornada minha aqui\n\nMinha possessão eterna,\nMais que a vida mais que o amor\nmais que tudo que eu conheço\nÉs, meu Deus, meu Salvador\n\nJunto a Ti, junto a Ti\nJunto a Ti, junto a Ti\nQuero andar Contigo sempre\nNa jornada minha aqui",
-    "id": 306
+    "id": "306",
+    "cifra": "G   Dm7  G/B C    C#°   G   Em    F D\nMais perto quero estar, meu Deus de Ti\n  G Dm7  G/B C     C#°  G Em   Am  D  G\nAinda que seja a dor que me una a Ti\nG       C          G     G     C     D    G\nEu sempre hei de rogar: Mais perto quero estar\n G   Dm7  G/B C    C#°  G  Em  Am  D G\nMais perto quero estar, meu Deus de Ti\n\nMinha alma cantará a Ti Senhor\nCheia de gratidão por Teu amor\nNas trevas vou cantar: “Mais perto quero estar”\nMais perto quero estar, meu Deus de Ti\n\nE quando Cristo enfim me vier chamar\nNos céus com Serafins irei morar\nEntão me alegrarei perto de Ti meu Rei\nPerto de Ti meu Rei, meu Deus de Ti",
+    "letra": "Mais perto quero estar\nMeu Deus de Ti\nAinda que seja a dor que me una a Ti\n\nEu sempre hei de rogar: Mais perto quero estar\nMais perto quero estar\nMeu Deus de Ti\n\nMinha alma cantará a Ti Senhor\nCheia de gratidão por Teu amor\n\nNas trevas vou cantar: “Mais perto quero estar”\nMais perto quero estar\nMeu Deus de Ti\n\nE quando Cristo enfim me vier chamar\nNos céus com Serafins irei morar\n\nEntão me alegrarei perto de Ti meu Rei\nPerto de Ti meu Rei, meu Deus de Ti\n\nJunto a Ti, junto a Ti\nJunto a Ti, junto a Ti\nQuero andar Contigo sempre\nNa jornada minha aqui\n\nMinha possessão eterna,\nMais que a vida mais que o amor\nmais que tudo que eu conheço\nÉs, meu Deus, meu Salvador\n\nJunto a Ti, junto a Ti\nJunto a Ti, junto a Ti\nQuero andar Contigo sempre\nNa jornada minha aqui"
   },
   {
+    "atualizado": {
+      "_seconds": 1798352560,
+      "_nanoseconds": 282000000
+    },
     "nome": "Manancial",
+    "cifra": "G    D/F#   Em\nManancial, Fonte de vida\n              Am            C\nDe onde eu preciso e quero beber\n         Am D\nTodos os dias\n                G      D/F#   Em\nÉ mais que um desejo, Tu és essencial\n          C        Am7                D\nPra sustentar a minha vida, Senhor Jesus\n          G   D/F#\nEu tenho sede de Ti\n           Em7     C\nMinh’alma anseia por Ti\n        Em               Am    C            D\nEu só descanso quando estou junto aos Teus Pés\n       G   D/F#\nEu tenho sede de Ti\n           Em7     C\nMinh’alma anseia por Ti\n   Em             Am      D      C\nManancial, única Fonte de vida Tu és",
     "letra": "Manancial, fonte de vida\nDe onde eu preciso e quero beber\nTodos os dias\nÉ mais que um desejo Tu és essencial\nPra sustentar a minha vida Senhor Jesus\n\nEu tenho sede de Ti\nMinh'alma anseia por Ti\nEu só descanso quando estou junto aos Teus pés\nEu tenho sede de Ti\nMinh'alma anseia por Ti\nManancial, única fonte de vida Tu és",
-    "id": 307
+    "id": "307"
   },
   {
-    "nome": "Maravilhoso é Jesus (Fonte de Alegria)",
     "letra": "Maravilhoso é Jesus\nBendito Rei em toda terra\nRendemos glória ao Cordeiro\nMaravilho Ele é\n\nDigno de louvor é o meu Senhor\nE engrandecido em toda terra\nFonte de alegria, muita alegria\nComo o Senhor outro não há",
-    "id": 308
+    "cifra": "D      G        D    G   A\nMaravilhoso é Jesus\n D       G           D\nBendito Rei em toda terra\n G         A   F#m     Bm\nRendemos glória ao Cordeiro\n G      A     D\nMaravilhoso Ele é\nG            A  F#m      Bm\nDigno de louvor é o meu Senhor\nG          A            D\nE engrandecido em toda terra\n G            A    F#m      Bm\nFonte de alegria, muita alegria\n Em        A            D\nComo o Senhor outro não há",
+    "nome": "Maravilhoso é Jesus (Fonte de Alegria)",
+    "atualizado": {
+      "_seconds": 1798352560,
+      "_nanoseconds": 418000000
+    },
+    "id": "308"
   },
   {
+    "id": "309",
+    "atualizado": {
+      "_seconds": 1798352560,
+      "_nanoseconds": 565000000
+    },
     "nome": "Mergulhar em Teu Ser (Conhecerei)",
     "letra": "Mergulhar em Teu Ser\nEncontrar-me contigo\nMeu maior prazer\nSer Teu amigo\nOuvir Tua voz\nAs batidas no meu coração\nFala Senhor\nEnsina-me Tua canção\n\nConhecerei e prosseguirei\nEm conhecer-te Senhor\nMe lançarei com tudo o que sou\nNas profundezas do Teu imenso amor\n\nTe amarei com meu coração\nCom todas as minhas forças\nE cantarei louvores\nA Ti, meu Deus, meu Redentor",
-    "id": 309
+    "cifra": "A                               Bm7\nMergulhar em Teu Ser encontrar-me contigo\n      A/C#                   D2\nMeu maior prazer Ser Teu amigo\n     F#m7     F#m/E                C#m7\nOuvir Tua voz As batidas do Teu coração\n  Bm                     E/G#   D/E\nFala Senhor, Ensina-me, Tua canção\n         A             Bm7\nConhecerei e prosseguirei\n        D7M         Esus\nEm conhecer-te Senhor\nFdim     F#m7               F#m7/E\nMe lançarei com tudo o que sou\n            F#m7/D#            D2   D/E\nNas profundezas do Teu imenso amor\n        A2            Bm7\nTe amarei com meu coração\n                D7M      Esus\nCom todas as minhas forças\n E/G#   G2        D/F#\nE cantarei louvores\nTag:                                                      (1ª vez: A  A  G/A  G/A)\nE    D           D/E                           A       (2ª vez no tag:  F#m  F#m/E)\nA Ti, meu Deus, meu Redentor"
   },
   {
-    "nome": "Mesmo que minh’alma esteja abatida (Adorarei a Ti)",
+    "atualizado": {
+      "_seconds": 1798352560,
+      "_nanoseconds": 697000000
+    },
     "letra": "Mesmo que minh’alma esteja abatida\nMesmo que a angústia me pareça sufocar\nEu clamarei a Ti que és o Autor da Vida\nE vens com Teu amor me consolar\n\nMesmo que o céu pareça tão escuro\nMesmo que o sol pareça não brilhar\nEu sei que Tu me fazes repousar seguro\nPois Tua Palavra é luz pra me guiar\n\nAdorarei a Ti, Senhor, com todo o meu ser\nAdorarei a Ti, Senhor, enquanto eu viver\nMesmo que haja lutas e tribulações\nAdorarei a Ti, Senhor, com meu coração",
-    "id": 310
+    "cifra": "Am                                               Am7/M\nMesmo que minh’alma esteja abatida\n Am7                                C/D\nMesmo que a angústia me pareça sufocar\nDm              Dm7/M                Dm7         Dm6\nEu clamarei a Ti que és o Autor da Vida\n   F                         E\nE vens com Teu amor me consolar\nMesmo que o céu pareça tão escuro\nMesmo que o sol pareça não brilhar\nEu sei que Tu me fazes repousar seguro\nPois Tua Palavra é luz pra me guiar\n  Am       F                G          C   G/B\nAdorarei a Ti, Senhor, com todo o meu ser\n  Am       F               G       E  Am    E\nAdorarei a Ti, Senhor, enquanto eu viver\n Am             F    G         C7+\nMesmo que haja lutas e tribulações\n  Am      F                         E\nAdorarei a Ti, Senhor, com meu coração",
+    "nome": "Mesmo que minh’alma esteja abatida (Adorarei a Ti)",
+    "id": "310"
   },
   {
+    "id": "311",
+    "atualizado": {
+      "_seconds": 1798352561,
+      "_nanoseconds": 104000000
+    },
     "nome": "Meu coração",
-    "letra": "Meu coração, meu corpo\nMinha mente, minh’alma\nEu entrego a Ti, oh Senhor\n\nEu entrego a minha vida\nNum sacrifício vivo\nMeu Senhor, usa-me\nMeu Senhor, eis-me aqui!",
-    "id": 311
+    "cifra": "C    G/B      Am\nMeu coração, meu corpo\n      C           G\nMinha mente, minh’alma\n     C    G/B    Am     C   (Gm7 C)\nEu entrego a Ti, oh Senhor\n       F         G\nEu entrego a minha vida\n    Em  C    E   Am  (G)\nNum sacrifício vivo\n F      G     C\nMeu Senhor, usa-me\n F      G      C\nMeu Senhor, eis-me aqui!",
+    "letra": "Meu coração, meu corpo\nMinha mente, minh’alma\nEu entrego a Ti, oh Senhor\n\nEu entrego a minha vida\nNum sacrifício vivo\nMeu Senhor, usa-me\nMeu Senhor, eis-me aqui!"
   },
   {
-    "nome": "Meu Jesus, Salvador (Aclame ao Senhor)",
+    "cifra": "A          E\nMeu Jesus, Salvador\n F#m    E        D\nOutro igual não há\n         A      D      A/C#\nTodos os dias quero louvar\n     F#m       G  D/F# E\nAs maravilhas do Teu amor\nA        E\nConsolo, Abrigo\nF#m        E         D\nForça e Refúgio é o Senhor\n                A\nCom todo o meu ser\n     D          A/C#\nCom tudo o que sou\n F#m       G D/F#  E\nSempre Te adorarei\n   A        F#m          D          E\nAclame ao Senhor toda a Terra e cantemos\n  A          F#m      D        E\nPoder, majestade, louvores ao Rei\n   F#m         E         D\nMontanhas se prostrem e rujam os mares\n    E  D/F#    E/G#\nAo som de Teu nome\n  A          F#m     D            E\nAlegre te louvo por Teus grandes feitos\n    A       F#m         D      E\nFirmado estarei, sempre Te amarei\n F#m    E          D       E\nIncomparáveis são Tuas promessas\n     A\nPra mim",
     "letra": "Meu Jesus, Salvador\nOutro igual não há\nTodos os dias, quero louvar\nAs maravilhas do Teu amor\n\nConsolo, Abrigo\nForça e Refúgio é o Senhor\nCom todo o meu ser\nCom tudo o que sou\nSempre Te adorarei\n\nAclame ao Senhor toda a Terra e cantemos\nPoder, majestade, louvores ao Rei\nMontanhas se prostrem e rujam os mares\nAo som de Teu nome\n\nAlegre te louvo por Teus grandes feitos\nFirmado estarei, sempre Te amarei\nIncomparáveis são Tuas promessas\nPra mim",
-    "id": 312
+    "nome": "Meu Jesus, Salvador (Aclame ao Senhor)",
+    "id": "312",
+    "atualizado": {
+      "_seconds": 1798352560,
+      "_nanoseconds": 840000000
+    }
   },
   {
     "nome": "Meu Maior Prazer (Derrama Tua Glória)",
     "letra": "Meu maior prazer\nEstar em Tua presença\nProstrado aos Teus pés\nTe adorar Jesus Senhor da minha vida\n\nEu ouço a Tua voz\nEu sinto o Teu mover aqui\nQuero mais de Ti Senhor\nDo Teu poder e tua unção\nEu ergo minhas mãos e clamo\n\nDerrama Tua glória\nDerrama Tua shekinah Senhor\nInunda o meu ser nos rios deste amor\nDerrama Tua glória\nDerrama Tua shekinah Senhor\nTransborda o meu ser nos rios deste amor",
-    "id": 313
-  },
-  {
-    "nome": "Meu Maior Prazer (Derrama Tua Glória)",
-    "letra": "Meu maior prazer\nEstar em Tua presença\nProstrado aos Teus pés\nTe adorar Jesus, Senhor da minha vida\n\nEu ouço a Tua voz\nEu sinto Teu mover aqui\nQuero mais de Ti Senhor\nDo Teu poder e Tua unção\nEu ergo minhas mãos e clamo\n\nDerrama Tua glória\nDerrama Tua Shekinah Senhor\nInunda o meu ser nos rios deste amor\n\nDerrama Tua glória\nDerrama Tua Shekinah Senhor\nTransborda o meu ser nos rios deste amor",
-    "id": 314
+    "atualizado": {
+      "_seconds": 1798361900,
+      "_nanoseconds": 496000000
+    },
+    "cifra": "Intro C#m  A  E  B\nC#m7       A\nMeu maior prazer\nC#m7            B\nEstar em Tua presença\nC#m7           A\nProstrado aos Teus pés\n      B7                       C#m\nTe adorar Jesus Senhor da minha vida\nC#m7           A\nEu ouço a Tua voz\nC#m7                 B\nEu sinto o Teu mover aqui\nC#m7              F#m\nQuero mais de Ti Senhor\n     B7\nDo Teu poder e tua unção\n   B4                B7\nEu ergo minhas mãos e clamo\nC#m7       F#m   E/G#  B\nDerrama Tua gló --- ria\n           E     E/G#    A  E/G#\nDerrama Tua shekinah Senhor\n        F#m                G#7    C#m7\nInunda o meu ser nos rios deste amor\nC#m7       F#m   E/G#  B\nDerrama Tua gló --- ria\n           E     E/G#    A  E/G#\nDerrama Tua shekinah Senhor\n        F#m                   G#7     C#m7\nTransborda o meu ser nos rios deste amor",
+    "id": "313"
   },
   {
     "nome": "Meu Senhor, Tu Me Conheces (Purifica-me)",
+    "cifra": "A                             G9add.\nMeu Senhor, Tu me conheces\n            D\nSabes quem sou\n            A\nE do que eu preciso\nA                            G9add.\nMeu Amado, Tu me conheces\n            D\nSabes quem sou\n            A\nE do que eu preciso\nD9add.\nPurifica-me\n            A\nLimpa o meu coração\n            Em7         (D/F# G)\nEu preciso de Ti, Senhor\n     A\nMais e mais\n       Em (D/F#       G)         A\nMais e mais,             Mais e mais\n     D/F#  E/G#          A\nMais e mais,      Mais e mais",
+    "id": "315",
     "letra": "Meu Senhor, Tu me conheces\nSabes quem sou\nE do que eu preciso\n\nMeu Amado, Tu me conheces\nSabes quem sou\nE do que eu preciso\n\nPurifica-me\nLimpa o meu coração\nEu preciso de Ti, Senhor\nMais e mais\n\nMais e mais\nMais e mais",
-    "id": 315
+    "atualizado": {
+      "_seconds": 1798352560,
+      "_nanoseconds": 965000000
+    }
   },
   {
+    "id": "316",
+    "atualizado": {
+      "_seconds": 1798352561,
+      "_nanoseconds": 274000000
+    },
+    "cifra": "Intro: G (23-21-20-32-30) G (32-20-32-30) Em (32-20-32-30)\nG (32-20-32-23) Em (23-21-20-32-30) G\n      Em                G\nMeus pedaços, cacos quebrados\n        Em               G\nMas tua graça me fez de novo\n        Em            G\nE eu nada tendo, fui resgatado\n             D                Em  D\nSou livre em Ti, sou livre em Ti\nC               D\nSublime graça, supremo amor\n Em             (D) C\nQue salva alguém assim                               Refrão “A”\n C                D\nFui tão perdido, mas Deus me achou\n Em            (D) C\nTão cego até ver a Ti\n                 G        D\nE agora eu vejo a Ti, Jesus\n               Em              C\nEu vejo quanto amor tens no olhar           Refrão “B”\n              G         D\nTua vida perfeita entregou\n            Em           C\nPra vidas quebradas restaurar\nSolo 1: Em (23-21-20-32-30) G (32-20-23-20) Em (23-21-20-32-30) G\n             Em              G\nLevou meus erros e os meus fracassos\n         Em        G\nE pôs tesouros em vasos de barro\n         Em          G\nE agora, Deus, eu serei teu vaso\n            D              Em D\nQue o mundo veja Jesus em mim\n                          C                         C\nRefrão: A+B  1X em “C”: SUBLIME GRAÇA...[...] RESTAURAR\nSolo 2: G (32-20-32-30) D (32-20-32-30) Em (32-20-32-30)\nC (21-20-32-30) (21-20-32-30)\n53                      53\n                          G   D   Em   C\nBacking durante o solo: Amor.... Graça...\n                         G                       (D)  C\nRefrão A 3x em “G”: Sublime graça... [...] até ver a Ti",
     "nome": "Meus Pedaços (Broken Vessels)",
-    "letra": "Meus pedaços, cacos quebrados\nMas tua graça me fez de novo\nE eu nada tendo, fui resgatado\nSou livre em Ti, sou livre em Ti\n\nSublime graça, supremo amor\nQue salva alguém assim\nFui tão perdido, mas Deus me achou\nTão cego até ver a Ti\n\nE agora eu vejo a Ti, Jesus\nEu vejo quanto amor tens no olhar\nTua vida perfeita entregou\nPra vidas quebradas restaurar\n\nLevou meus erros e os meus fracassos\nE pôs tesouros em vasos de barro\nE agora, Deus, eu serei teu vaso\nQue o mundo veja Jesus em mim\n\nSublime graça, supremo amor\nQue salva alguém assim\nFui tão perdido, mas Deus me achou\nTão cego até ver a Ti\n\nE agora eu vejo a Ti, Jesus\nEu vejo quanto amor tens no olhar\nTua vida perfeita entregou\nPra vidas quebradas restaurar\n\nAmor, graça",
-    "id": 316
+    "letra": "Meus pedaços, cacos quebrados\nMas tua graça me fez de novo\nE eu nada tendo, fui resgatado\nSou livre em Ti, sou livre em Ti\n\nSublime graça, supremo amor\nQue salva alguém assim\nFui tão perdido, mas Deus me achou\nTão cego até ver a Ti\n\nE agora eu vejo a Ti, Jesus\nEu vejo quanto amor tens no olhar\nTua vida perfeita entregou\nPra vidas quebradas restaurar\n\nLevou meus erros e os meus fracassos\nE pôs tesouros em vasos de barro\nE agora, Deus, eu serei teu vaso\nQue o mundo veja Jesus em mim\n\nSublime graça, supremo amor\nQue salva alguém assim\nFui tão perdido, mas Deus me achou\nTão cego até ver a Ti\n\nE agora eu vejo a Ti, Jesus\nEu vejo quanto amor tens no olhar\nTua vida perfeita entregou\nPra vidas quebradas restaurar\n\nAmor, graça"
   },
   {
+    "id": "317",
     "nome": "Minh'alma Confia No Senhor",
+    "atualizado": {
+      "_seconds": 1798352561,
+      "_nanoseconds": 700000000
+    },
     "letra": "Minh'alma confia no Senhor\nPra sempre lhe redenrei louvor\nMesmo se Deus revelar\nQue é tempo de esperar\nEm Sua vontade farei meu descansar\n\nCom calma me rendo em oração\nAté a paz encher meu coração\nE quando Deus decidir\nQue é tempo de agir\nSua vontade ninguém pode impedir\n\nAgindo Deus as águas não te afogarão\nAgindo Deus os inimigos cairão\nAgindo Deus o fogo não nos queimará\nAgindo Deus, quem impedirá?\n\nAgindo Deus o coração do Rei se inclinará\nAgindo Deus o mar se abrirá\nAgindo Deus até o deserto vira um jardim\nE quanto mais se Deus agir em mim\n\nNa espera, nas lutas ou na dor\nConfio que Deus sabe melhor\nSeu soberano poder realiza o Seu querer\nEm toda terra, em mim e em você!\n\nAgindo Deus o desviado volta ao caminho\nA Sua graça é bem maior que a dor do espinho\nAgindo Deus o coxo salta o cego enxergará\nAgindo Deus quem impedirá?",
-    "id": 317
+    "cifra": "(A)   D      Em       F#m   G\nMinh’alma confia no Senhor\nG      D          Em        C  A\nPra sempre Lhe renderei louvor\nA         F#\nMesmo se Deus revelar\n       Bm    A      G\nQue é tempo de esperar\n        D          Em           A\nEm Sua vontade farei meu descansar\n(A)   D     Em        F#m   G\nCom calma me rendo em oração\nG       D        Em       C  A\nAté a paz encher meu coração\nA         F#\nE quando Deus decidir\n       Bm    A   G\nQue é tempo de agir\n        D        Em           A\nSua vontade ninguém pode impedir\n(A)     D      Em           F#m     G\nAgindo Deus as águas não Te afogarão\nG       D       G           C   A\nAgindo Deus os inimigos cairão\nA      F#                 Bm    A  G\nAgindo Deus o fogo não nos queimará\nG      D        A       D  (A)\nAgindo Deus, quem impedirá?\n(A)     D       Em               F#m    G\nAgindo Deus o coração do rei se inclinará\nG       D      G          C A\nAgindo Deus o mar se abrirá\nA       F#                  Bm   A    G\nAgindo Deus até o deserto vira um jardim\nG                    D            A                       Bb      (Sobe o tom             F )\nE quando mais se Deus agir em mim\n      F          Gm        Am   Bb\nNa espera, nas lutas ou na dor\n     F       Gm          Eb C\nConfio que Deus sabe melhor\n       A       A7/4     Dm    C    Bb\nSeu soberano poder realiza o Seu querer\n          F          Bb   C     F  C\nEm toda a terra, em mim e em você!\nC       F        Gm        Am        Bb\nAgindo Deus o desviado volta ao caminho\n      F           Bb           Eb       C\nA Sua graça é bem maior que a dor do espinho\nC       A          A7/4         Dm    C    Bb\nAgindo Deus, o coxo salta e o cego enxergará\n        F      Bb    C   Bb Am Gm  F\nAgindo Deus, quem impedirá?"
   },
   {
     "nome": "Minha paz vos dou",
+    "atualizado": {
+      "_seconds": 1798352561,
+      "_nanoseconds": 414000000
+    },
     "letra": "Minha paz vos dou\nMinha paz vos dou\nNão como o mundo\nEu vo-la dou\nMinha paz vos dou\n\nA fé vos dou\nA fé vos dou\nNão como o mundo\nEu vo-la dou\nA fé vos dou\n\nEsperança vos dou\nEsperança vos dou\nNão como o mundo\nEu vo-la dou\nEsperança vos dou\n\nAmor vos dou\nAmor vos dou\nNão como o mundo\nEu vo-lo dou\nAmor vos dou",
-    "id": 318
+    "id": "318",
+    "cifra": "G      Am      G/B Am\nMinha paz vos dou\nG      Am      G/B Am\nMinha paz vos dou\nC\nNão como o mundo\nC\nEu vo-la dou\nG      D       C G/B Am G\nMinha paz vos dou\nA fé vos dou\nA fé vos dou\nNão como o mundo\nEu vo-la dou\nA fé vos dou\nEsperança vos dou\nEsperança vos dou\nNão como o mundo\nEu vo-la dou\nEsperança vos dou\nAmor vos dou\nAmor vos dou\nNão como o mundo\nEu vo-lo dou\nAmor vos dou"
   },
   {
-    "nome": "Minha vida entrego a Ti (Senhor do Universo)",
     "letra": "Minha vida entrego a Ti\nOs meus sonhos entrego a Ti\nFaz de mim um vaso novo\nCom coração novo\nVaso de barro em Tuas mãos\n\nReconheço que posso errar\nMas eu sei que existe o perdão\nÉ por causa do sangue\nQue foi derramado\nPor causa do teu grande amor\n\nTu és Senhor do Universo\nÉs o Filho de Deus\nTu és o Cordeiro Santo\nQue morreu numa cruz\n\nTeu sangue é precioso\nVenceste a morte\nE estás assentado\nÀ destra de Deus\nDeus Pai",
-    "id": 319
+    "cifra": "C       G/B    Am   Am/G\nMinha vida entrego a Ti\n        F         Em     Dm\nOs meus sonhos entrego a Ti\n        F           G         Em     Am\nFaz de mim um vaso novo, com coração novo\n F       Dm            G\nVaso de barro em Tuas mãos\n      C       G/B      Am    Am/G\nReconheço que posso errar\n        F        Em         Dm\nMas eu sei que existe o perdão\n       F        G          Em        Am\nÉ por causa do sangue, que foi derramado\n    F         Dm          G\nPor causa do teu grande amor\n   C               G/B\nTu És Senhor do Universo\nAm             Am/G\nÉs o Filho de Deus\n   F              C  E\nTu És o Cordeiro Santo\n                  F   G\nQue morreu numa cruz\n     C           G/B\nTeu sangue é precioso\nAm         Am/G  F\nVenceste a morte\n             C  E\nE estás assentado\n             F     G    C\nÀ destra de Deus, Deus Pai",
+    "id": "319",
+    "atualizado": {
+      "_seconds": 1798352561,
+      "_nanoseconds": 556000000
+    },
+    "nome": "Minha vida entrego a Ti (Senhor do Universo)"
   },
   {
     "nome": "Minh’alma engrandece ao Senhor",
     "letra": "Minh’alma engrandece ao Senhor\nMeu Espírito se alegra em Deus,\nMeu Salvador\nPois com poder tem feito grandes coisas\nE com misericórdia, demonstrado amor\n\nSanto, Santo, Santo és Senhor! (2x)\n\nTem enchido nossas lâmpadas\nCom o óleo do Espírito\nTem feito Sua vide florescer",
-    "id": 320
+    "id": "320",
+    "cifra": "D           Em         F#m Bm\nMinh’alma engrandece ao Senhor\n       Em         A7               G D/F# Em D A7\nMeu Espírito se alegra em Deus, Meu Salvador\n      D            Em           F#m      Bm\nPois com poder tem feito grandes coisas\n   Em        A7           D           D7\nE com misericórdia, demonstrado amor\n G  A   F#m    Bm      Em    A7    D    D7\nSanto,     Santo,      Santo és Senhor! (2x)\n       G             A\nTem enchido nossas lâmpadas\n      F#m         Bm\nCom o óleo do Espírito\n     Em     E7        A   A7\nTem feito Sua vide florescer",
+    "atualizado": {
+      "_seconds": 1798352561,
+      "_nanoseconds": 833000000
+    }
   },
   {
-    "nome": "Molda meu coração",
+    "cifra": "C  C#°     Dm (Dm4/7 Dm7) G\nMolda meu coração\nG  Am  G/B  C    (C2 C)\nMolda meu coração\n   C   C#°     Dm  (Dm4/7   Dm7)  G\nFaze-o sensível a Ti\nG   Am  G/B  C     (Gm C7)\nE à dor do meu irmão\n             F      G\nSentindo Tua compaixão\n        Em     Am\nAmando como Jesus\nG#         C\nMolda meu coração\nG#        C\nIgual ao Teu",
+    "id": "321",
     "letra": "Molda meu coração\nMolda meu coração\nFaze-o sensível a Ti\nE à dor do meu irmão\n\nSentindo Tua compaixão\nAmando como Jesus\nMolda meu coração\nIgual ao Teu",
-    "id": 321
+    "atualizado": {
+      "_seconds": 1798352561,
+      "_nanoseconds": 975000000
+    },
+    "nome": "Molda meu coração"
   }
 ]
